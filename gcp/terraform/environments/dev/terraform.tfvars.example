@@ -1,0 +1,34 @@
+# ============================================================================
+# Development Environment - Terraform Variables Example
+# ============================================================================
+# Copie este arquivo para terraform.tfvars e preencha com seus valores
+# ============================================================================
+
+# GCP Configuration
+project_id = "seu-projeto-gcp-dev"
+region     = "us-central1"
+zone       = "us-central1-a"
+
+# Storage Configuration
+bronze_bucket_name = "data-lake-bronze-dev"
+silver_bucket_name = "data-lake-silver-dev"
+gold_bucket_name   = "data-lake-gold-dev"
+
+# PostgreSQL Configuration
+postgres_host     = "10.0.0.5"  # ou "localhost" para testes locais
+postgres_port     = "5432"
+postgres_db       = "dados_sinteticos"
+postgres_user     = "postgres"
+postgres_password = "sua-senha-segura"  # Será armazenada no Secret Manager
+
+# Network Configuration (opcional)
+# vpc_connector_name = "vpc-connector-dev"
+# vpc_network        = "default"
+
+# Labels
+labels = {
+  environment = "dev"
+  managed_by  = "terraform"
+  team        = "data-engineering"
+  project     = "data-pipeline"
+}

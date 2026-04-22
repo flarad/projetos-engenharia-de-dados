@@ -1,0 +1,37 @@
+# Configuração de Orquestração de Extrações
+# Arquivo de configuração para orchestrate_extractions.py
+
+# Lista de fontes de dados
+sources:
+  - name: dados_sinteticos
+    type: postgresql
+    script: extract_postgres_data.py
+    enabled: true
+    description: "Banco principal com dados sintéticos"
+  
+  - name: vendas
+    type: postgresql
+    script: extract_multi_databases.py
+    enabled: true
+    description: "Banco de vendas (produtos, pedidos, etc)"
+  
+  - name: crm
+    type: mysql
+    script: extract_mysql_data.py
+    enabled: true
+    description: "Banco CRM (leads, campanhas, etc)"
+
+# Configurações de execução
+parallel: true  # Executar em paralelo ou sequencial
+max_workers: 3  # Número máximo de workers paralelos
+
+# Diretório de saída
+output_dir: extracted_data
+
+# Notificações (futuro)
+notifications:
+  enabled: false
+  email: null
+  slack_webhook: null
+
+# Made with Bob

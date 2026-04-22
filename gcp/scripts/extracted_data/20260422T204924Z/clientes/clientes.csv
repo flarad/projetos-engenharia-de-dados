@@ -1,0 +1,51 @@
+id,nome,cpf,email,cidade,estado,data_nasc,criado_em
+1,Ursula Campos,104.332.181-00,ursula605@email.com,Fortaleza,CE,1962-01-03,2022-12-06 15:24:52
+2,Henrique Nunes,890.838.637-86,henrique604@email.com,Porto Alegre,RS,1960-03-23,2023-10-19 12:12:24
+3,Karina Santos,423.511.615-05,karina868@email.com,Salvador,BA,1998-05-26,2022-03-09 11:56:59
+4,Xenia Correia,781.618.495-60,xenia592@email.com,Curitiba,PR,2005-02-02,2024-10-24 05:41:00
+5,Henrique Nunes,413.164.752-47,henrique380@email.com,Salvador,BA,1973-11-09,2024-12-26 05:45:27
+6,Vitor Cardoso,192.832.764-85,vitor948@email.com,Goiânia,GO,2004-09-08,2024-11-29 12:16:09
+7,Karina Santos,030.564.139-58,karina898@email.com,Florianópolis,SC,1980-04-21,2024-02-15 12:41:25
+8,Mariana Castro,724.238.849-07,mariana439@email.com,Ribeirão Preto,SP,1997-07-12,2022-12-07 16:52:13
+9,Eduarda Rocha,871.012.269-90,eduarda66@email.com,Fortaleza,CE,1984-10-15,2024-04-01 22:48:45
+10,Isabela Ferreira,801.845.146-06,isabela162@email.com,Recife,PE,1960-12-24,2023-02-14 03:51:19
+11,Queila Ramos,281.489.325-49,queila781@email.com,Belo Horizonte,MG,1994-09-01,2024-07-19 10:16:21
+12,Karina Santos,701.543.039-84,karina970@email.com,Rio de Janeiro,RJ,1965-12-16,2025-06-21 15:33:07
+13,Carla Souza,822.782.489-79,carla434@email.com,Curitiba,PR,1994-12-23,2022-11-09 11:27:18
+14,Wanda Dias,465.787.133-10,wanda66@email.com,Salvador,BA,1961-10-18,2022-12-24 11:17:56
+15,Sabrina Moura,301.031.051-07,sabrina527@email.com,Curitiba,PR,1977-11-16,2022-11-29 19:19:37
+16,Rafael Torres,299.737.631-90,rafael100@email.com,Goiânia,GO,1987-06-14,2023-10-01 15:00:13
+17,Olivia Mendes,010.651.333-83,olivia550@email.com,Recife,PE,1968-07-06,2023-03-09 16:54:56
+18,Olivia Mendes,317.810.801-78,olivia949@email.com,São José dos Campos,SP,1975-03-14,2024-01-25 10:00:48
+19,Paulo Gomes,360.260.647-37,paulo293@email.com,Fortaleza,CE,2004-12-26,2024-05-13 08:32:41
+20,Vitor Cardoso,723.430.980-26,vitor766@email.com,Salvador,BA,1963-01-19,2024-01-11 15:57:51
+21,Queila Ramos,820.812.191-66,queila692@email.com,Campinas,SP,1975-07-04,2025-10-15 00:19:00
+22,Sabrina Moura,399.091.699-83,sabrina536@email.com,Salvador,BA,1976-04-22,2025-01-17 13:33:56
+23,Karina Santos,346.247.510-00,karina470@email.com,Belém,PA,1996-02-03,2024-04-15 04:27:48
+24,Gabriela Alves,842.513.542-73,gabriela449@email.com,Campinas,SP,1994-12-10,2024-08-08 04:59:59
+25,Zara Nascimento,808.412.411-04,zara761@email.com,Manaus,AM,1969-05-10,2024-07-28 13:41:25
+26,Gabriela Alves,534.874.016-06,gabriela850@email.com,Porto Alegre,RS,1962-01-11,2025-04-12 21:24:30
+27,Eduarda Rocha,427.868.011-25,eduarda968@email.com,Ribeirão Preto,SP,2004-03-18,2022-02-25 23:13:34
+28,Lucas Pereira,982.620.450-17,lucas921@email.com,Salvador,BA,1973-11-08,2024-11-02 01:04:47
+29,Diego Lima,586.923.226-01,diego26@email.com,Belo Horizonte,MG,1981-07-26,2024-11-06 15:56:52
+30,Xenia Correia,342.160.733-87,xenia837@email.com,Ribeirão Preto,SP,1989-06-10,2025-06-28 15:48:48
+31,Zara Nascimento,330.365.414-03,zara360@email.com,Goiânia,GO,1992-07-22,2025-08-03 13:58:04
+32,Rafael Torres,501.429.401-43,rafael611@email.com,Fortaleza,CE,1982-12-26,2023-05-03 06:44:16
+33,Nicolas Barbosa,981.693.406-08,nicolas2@email.com,Manaus,AM,1994-11-24,2025-02-26 13:54:13
+34,Xenia Correia,356.159.514-60,xenia520@email.com,Porto Alegre,RS,2002-07-11,2023-09-18 02:34:25
+35,Wanda Dias,482.366.299-70,wanda309@email.com,Fortaleza,CE,1995-01-10,2023-03-22 16:55:07
+36,Gabriela Alves,699.577.738-79,gabriela485@email.com,São José dos Campos,SP,1970-11-03,2023-03-17 20:19:26
+37,Queila Ramos,951.343.320-02,queila48@email.com,Curitiba,PR,1990-10-28,2025-04-08 19:21:33
+38,Carla Souza,769.367.632-51,carla672@email.com,Florianópolis,SC,1960-02-25,2023-10-23 10:35:56
+39,Henrique Nunes,287.083.172-24,henrique821@email.com,Recife,PE,2002-09-18,2024-07-14 00:04:17
+40,Karina Santos,798.687.277-23,karina266@email.com,São José dos Campos,SP,1975-11-09,2025-04-04 15:36:12
+41,Yago Pinto,873.471.434-03,yago344@email.com,Salvador,BA,1994-02-05,2022-08-23 07:22:28
+42,Henrique Nunes,623.166.587-92,henrique426@email.com,São Paulo,SP,1973-07-13,2025-11-06 14:49:24
+43,Yago Pinto,909.670.546-72,yago874@email.com,Ribeirão Preto,SP,1986-09-24,2025-02-15 05:08:34
+44,Rafael Torres,937.346.706-91,rafael345@email.com,Goiânia,GO,2003-07-24,2022-09-14 09:18:48
+45,Olivia Mendes,298.069.901-29,olivia659@email.com,Fortaleza,CE,1968-08-06,2022-03-20 02:44:49
+46,Isabela Ferreira,653.755.646-53,isabela259@email.com,Campinas,SP,1965-08-01,2025-03-09 13:38:54
+47,Rafael Torres,053.100.330-25,rafael637@email.com,Belo Horizonte,MG,1975-03-16,2024-11-05 23:14:05
+48,Diego Lima,937.452.991-24,diego797@email.com,Campinas,SP,1970-05-04,2024-06-17 22:55:50
+49,Ana Silva,496.631.931-58,ana714@email.com,São José dos Campos,SP,1979-11-20,2025-06-05 08:15:33
+50,Diego Lima,905.865.185-17,diego13@email.com,Campinas,SP,1986-08-04,2023-11-05 10:55:25

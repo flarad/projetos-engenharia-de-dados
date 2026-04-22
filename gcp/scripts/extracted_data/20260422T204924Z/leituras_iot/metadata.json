@@ -1,0 +1,54 @@
+{
+  "table_name": "leituras_iot",
+  "source": {
+    "database": "dados_sinteticos",
+    "schema": "public"
+  },
+  "bronze": {
+    "layer": "bronze",
+    "ingestion_mode": "full_extract",
+    "run_id": "20260422T204924Z",
+    "extracted_at_utc": "2026-04-22T20:49:24.742665+00:00"
+  },
+  "statistics": {
+    "table": "leituras_iot",
+    "total_records": 500,
+    "columns": [
+      {
+        "column_name": "id",
+        "data_type": "integer"
+      },
+      {
+        "column_name": "sensor_id",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "tipo",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "valor",
+        "data_type": "numeric"
+      },
+      {
+        "column_name": "unidade",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "lida_em",
+        "data_type": "timestamp without time zone"
+      }
+    ]
+  },
+  "export": {
+    "formats": [
+      "csv",
+      "json"
+    ],
+    "files": [
+      "extracted_data\\20260422T204924Z\\leituras_iot\\leituras_iot.csv",
+      "extracted_data\\20260422T204924Z\\leituras_iot\\leituras_iot.json"
+    ],
+    "record_count": 500
+  }
+}

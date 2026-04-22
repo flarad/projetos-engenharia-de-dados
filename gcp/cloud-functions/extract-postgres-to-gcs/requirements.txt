@@ -1,0 +1,17 @@
+# Cloud Function Dependencies
+# Python 3.11 runtime
+
+# Database connectivity
+psycopg2-binary==2.9.9
+
+# Data processing
+pandas==2.1.4
+
+# Google Cloud libraries
+google-cloud-storage==2.14.0
+
+# Functions Framework
+functions-framework==3.5.0
+
+# Additional utilities
+python-dateutil==2.8.2

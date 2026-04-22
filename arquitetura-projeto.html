@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arquitetura do Projeto - Pipeline de Dados GCP</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #121a30;
+      --panel-2: #1b2745;
+      --text: #eaf0ff;
+      --muted: #b8c4e3;
+      --accent: #67e8f9;
+      --bronze: #b87333;
+      --silver: #c0c0c0;
+      --gold: #d4af37;
+      --ok: #7ee787;
+      --warn: #ffd866;
+      --line: #2b3a67;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #09101f 0%, #101935 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      width: min(1200px, 92%);
+      margin: 0 auto;
+      padding: 32px 0 60px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #101935 0%, #1d2f5f 100%);
+      border-bottom: 1px solid var(--line);
+      padding: 48px 0 36px;
+    }
+
+    h1, h2, h3 {
+      margin-top: 0;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 14px;
+      color: var(--accent);
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+
+    p, li {
+      color: var(--muted);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .card {
+      background: rgba(18, 26, 48, 0.92);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: #20325f;
+      color: var(--accent);
+      font-size: 0.85rem;
+      margin-right: 8px;
+      margin-bottom: 8px;
+    }
+
+    .section {
+      margin-top: 28px;
+    }
+
+    .grid-2, .grid-3, .grid-4 {
+      display: grid;
+      gap: 18px;
+    }
+
+    .grid-2 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .grid-4 {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .flow {
+      display: grid;
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .flow-step {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      position: relative;
+    }
+
+    .flow-step::after {
+      content: "↓";
+      position: absolute;
+      left: 50%;
+      bottom: -18px;
+      transform: translateX(-50%);
+      font-size: 24px;
+      color: var(--accent);
+    }
+
+    .flow-step:last-child::after {
+      display: none;
+    }
+
+    .bronze { border-left: 6px solid var(--bronze); }
+    .silver { border-left: 6px solid var(--silver); }
+    .gold { border-left: 6px solid var(--gold); }
+    .accent { border-left: 6px solid var(--accent); }
+
+    .simple-box {
+      background: var(--panel-2);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .legend span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #17213f;
+      border: 1px solid var(--line);
+      padding: 8px 12px;
+      border-radius: 999px;
+      color: var(--text);
+      font-size: 0.9rem;
+    }
+
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .dot.bronze { background: var(--bronze); border: none; }
+    .dot.silver { background: var(--silver); border: none; }
+    .dot.gold { background: var(--gold); border: none; }
+    .dot.accent { background: var(--accent); border: none; }
+
+    code {
+      color: var(--ok);
+      background: #0b1329;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    ul {
+      padding-left: 18px;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 14px;
+    }
+
+    .timeline-item {
+      border-left: 3px solid var(--accent);
+      padding-left: 14px;
+    }
+
+    footer {
+      margin-top: 32px;
+      color: #92a2c8;
+      font-size: 0.95rem;
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+      .hero, .grid-2, .grid-3, .grid-4 {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container hero">
+      <div>
+        <span class="tag">Google Cloud Platform</span>
+        <span class="tag">Arquitetura Medalhão</span>
+        <span class="tag">Explicado para leigos</span>
+        <h1>Arquitetura do Projeto: Pipeline de Dados GCP</h1>
+        <p>
+          Este projeto foi pensado para receber dados de várias fontes, organizar essas informações em etapas,
+          melhorar a qualidade dos dados e entregar resultados prontos para análise de negócio.
+        </p>
+        <p>
+          Em termos simples: ele funciona como uma <strong>linha de produção de dados</strong>.
+          Os dados chegam “bagunçados”, passam por limpeza e organização, e no final viram informação útil para relatórios e decisões.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Resumo em linguagem simples</h3>
+        <ul>
+          <li><strong>Entradas:</strong> APIs, BI Publisher e BCC.</li>
+          <li><strong>Armazenamento inicial:</strong> dados brutos são guardados sem mudanças.</li>
+          <li><strong>Tratamento:</strong> os dados são limpos, validados e padronizados.</li>
+          <li><strong>Resultado final:</strong> indicadores e tabelas prontas para Power BI.</li>
+          <li><strong>Infraestrutura:</strong> tudo é descrito em código com Terraform.</li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section card">
+      <h2>1. Visão geral da arquitetura</h2>
+      <p>
+        A arquitetura segue o modelo <strong>Medalhão</strong>, dividido em três camadas:
+        <strong>Bronze</strong>, <strong>Silver</strong> e <strong>Gold</strong>.
+        Cada camada representa um nível maior de organização e valor para o negócio.
+      </p>
+
+      <div class="legend">
+        <span><i class="dot bronze"></i> Bronze = dados brutos</span>
+        <span><i class="dot silver"></i> Silver = dados limpos</span>
+        <span><i class="dot gold"></i> Gold = dados prontos para negócio</span>
+        <span><i class="dot accent"></i> Serviços de processamento e controle</span>
+      </div>
+
+      <div class="flow">
+        <div class="flow-step accent">
+          <h3>Fontes de dados</h3>
+          <p>
+            O projeto coleta informações vindas de <strong>API REST/SOAP</strong>,
+            <strong>BI Publisher</strong> e <strong>BCC</strong>.
+            Pense nisso como diferentes fornecedores entregando pacotes de informação.
+          </p>
+        </div>
+
+        <div class="flow-step bronze">
+          <h3>Bronze Layer — Dados brutos</h3>
+          <p>
+            Aqui os dados são guardados quase do jeito que chegaram.
+            O objetivo é preservar a origem, manter histórico e permitir auditoria.
+          </p>
+          <p>
+            No BigQuery, isso aparece em datasets como <code>bronze_data</code> e tabelas como
+            <code>bronze_orders_raw</code>.
+          </p>
+        </div>
+
+        <div class="flow-step accent">
+          <h3>Processamento</h3>
+          <p>
+            Nesta fase entram ferramentas como <strong>Dataproc (PySpark)</strong>,
+            <strong>Dataform (SQL)</strong> e <strong>Cloud Functions</strong>.
+            Elas limpam, validam, juntam e enriquecem os dados.
+          </p>
+        </div>
+
+        <div class="flow-step silver">
+          <h3>Silver Layer — Dados limpos</h3>
+          <p>
+            Nesta camada, os dados já foram corrigidos e organizados.
+            Registros duplicados podem ser removidos, tipos são padronizados e a qualidade é verificada.
+          </p>
+        </div>
+
+        <div class="flow-step gold">
+          <h3>Gold Layer — Dados para negócio</h3>
+          <p>
+            É a camada final, usada para relatórios, métricas e indicadores.
+            Aqui ficam informações como faturamento, segmentos de clientes e desempenho de produtos.
+          </p>
+        </div>
+
+        <div class="flow-step accent">
+          <h3>Consumo e visualização</h3>
+          <p>
+            O <strong>Power BI</strong> se conecta principalmente à camada Gold para criar dashboards,
+            relatórios operacionais e análises executivas.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section grid-2">
+      <div class="card">
+        <h2>2. O que cada tecnologia faz</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <h3>Cloud Functions</h3>
+            <p>
+              São pequenos programas acionados automaticamente. Aqui elas ajudam a buscar dados nas fontes,
+              validar conteúdo e fazer enriquecimentos pontuais.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <h3>BigQuery</h3>
+            <p>
+              É o grande repositório analítico do projeto. Funciona como um banco de dados muito preparado
+              para análises em grande volume.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <h3>Dataproc com PySpark</h3>
+            <p>
+              É usado quando há muito dado para processar. Pode executar limpezas, padronizações e regras
+              mais pesadas de transformação.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <h3>Dataform</h3>
+            <p>
+              Organiza transformações SQL, principalmente para mover dados da Bronze para Silver
+              e da Silver para Gold.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <h3>Cloud Scheduler + Pub/Sub + Workflows</h3>
+            <p>
+              Fazem o papel de agenda e coordenação. Eles definem quando cada processo começa
+              e garantem a ordem correta das etapas.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <h3>Cloud Storage</h3>
+            <p>
+              Guarda arquivos em bruto, dados temporários, exportações e backups.
+              É como um grande armário de arquivos do pipeline.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <h3>Terraform</h3>
+            <p>
+              É a ferramenta que descreve toda a infraestrutura como código.
+              Em vez de criar tudo manualmente, o projeto define a estrutura em arquivos reutilizáveis.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>3. Explicando as camadas Medalhão</h2>
+        <div class="simple-box bronze">
+          <h3>Bronze</h3>
+          <p>
+            É o “depósito inicial”. Os dados chegam e são guardados quase sem alteração.
+            Isso ajuda a manter o histórico original caso algo precise ser reprocessado depois.
+          </p>
+        </div>
+        <br />
+        <div class="simple-box silver">
+          <h3>Silver</h3>
+          <p>
+            É a “área de limpeza e organização”. Os dados passam por padronização,
+            checagem de qualidade e estruturação.
+          </p>
+        </div>
+        <br />
+        <div class="simple-box gold">
+          <h3>Gold</h3>
+          <p>
+            É a “área de entrega para negócio”. Os dados já viram métricas, resumos e visões úteis
+            para tomada de decisão.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section card">
+      <h2>4. Fluxo do dado ponta a ponta</h2>
+      <div class="grid-4">
+        <div class="simple-box">
+          <h3>1. Ingestão</h3>
+          <p>Cloud Functions extraem dados das fontes e registram metadados de auditoria.</p>
+        </div>
+        <div class="simple-box">
+          <h3>2. Armazenamento bruto</h3>
+          <p>Os dados entram na Bronze, preservando o formato original e a origem.</p>
+        </div>
+        <div class="simple-box">
+          <h3>3. Tratamento</h3>
+          <p>Dataproc, Dataform e Functions limpam, validam e transformam o conteúdo.</p>
+        </div>
+        <div class="simple-box">
+          <h3>4. Consumo</h3>
+          <p>Power BI e aplicações acessam a Gold com tabelas prontas para análise.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section grid-3">
+      <div class="card">
+        <h2>5. Estrutura de dados no BigQuery</h2>
+        <p>O BigQuery é dividido em datasets conforme a maturidade dos dados:</p>
+        <ul>
+          <li><code>bronze_data</code>: tabelas brutas, como <code>bronze_orders_raw</code>.</li>
+          <li><code>silver_data</code>: tabelas limpas, como <code>silver_orders</code>.</li>
+          <li><code>gold_data</code>: tabelas analíticas, como <code>gold_sales_metrics</code>.</li>
+        </ul>
+        <p>
+          Também existem tabelas auxiliares para metadados, qualidade e views consumidas por BI.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>6. Estrutura no Cloud Storage</h2>
+        <ul>
+          <li><code>raw/</code>: arquivos originais recebidos.</li>
+          <li><code>staging/</code>: dados temporários de processamento.</li>
+          <li><code>processed/</code>: arquivos já transformados.</li>
+          <li><code>exports/</code>: saídas para consumo.</li>
+          <li><code>backups/</code>: cópias de segurança.</li>
+        </ul>
+        <p>
+          Para leigos: o Cloud Storage funciona como um sistema de pastas onde cada etapa do pipeline
+          guarda seus arquivos.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>7. Orquestração e automação</h2>
+        <p>
+          O pipeline não depende de uma pessoa apertando botões manualmente.
+          Ele pode rodar sozinho com agenda e regras definidas.
+        </p>
+        <ul>
+          <li><strong>Cloud Scheduler:</strong> define horários.</li>
+          <li><strong>Pub/Sub:</strong> envia mensagens entre serviços.</li>
+          <li><strong>Workflows:</strong> coordena processos com dependências.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section card">
+      <h2>8. Organização do projeto em diretórios</h2>
+      <p>
+        O projeto é separado por responsabilidade, o que facilita manutenção e evolução.
+      </p>
+
+      <div class="grid-3">
+        <div class="simple-box">
+          <h3><code>cloud-functions/</code></h3>
+          <p>Funções de ingestão, validação e enriquecimento.</p>
+        </div>
+        <div class="simple-box">
+          <h3><code>dataproc/</code></h3>
+          <p>Jobs PySpark para processamento pesado.</p>
+        </div>
+        <div class="simple-box">
+          <h3><code>dataform/</code></h3>
+          <p>Transformações SQL para evolução das camadas.</p>
+        </div>
+        <div class="simple-box">
+          <h3><code>workflows/</code></h3>
+          <p>Arquivos de orquestração dos pipelines.</p>
+        </div>
+        <div class="simple-box">
+          <h3><code>terraform/</code></h3>
+          <p>Infraestrutura como código, com módulos reutilizáveis.</p>
+        </div>
+        <div class="simple-box">
+          <h3><code>tests/</code> e <code>monitoring/</code></h3>
+          <p>Testes, alertas e dashboards de operação.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section grid-2">
+      <div class="card">
+        <h2>9. Por que Terraform é importante aqui?</h2>
+        <p>
+          O documento deixa claro que o foco do projeto é <strong>construir o código da infraestrutura</strong>,
+          e não criar recursos diretamente em produção.
+        </p>
+        <p>
+          Isso traz benefícios como:
+        </p>
+        <ul>
+          <li>padronização do ambiente,</li>
+          <li>reuso de módulos,</li>
+          <li>versionamento no Git,</li>
+          <li>mais segurança para mudanças,</li>
+          <li>facilidade de revisão pela equipe.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>10. Benefício de negócio</h2>
+        <p>
+          No final, essa arquitetura permite transformar dados espalhados em uma base confiável
+          para relatórios, indicadores e decisões.
+        </p>
+        <ul>
+          <li>Mais confiança nos números.</li>
+          <li>Menos retrabalho manual.</li>
+          <li>Mais velocidade para criar análises.</li>
+          <li>Melhor rastreabilidade da origem dos dados.</li>
+          <li>Escalabilidade para crescer com o volume de informação.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section card">
+      <h2>11. Resumo final para quem não é técnico</h2>
+      <p>
+        Imagine uma fábrica:
+      </p>
+      <ul>
+        <li>os dados entram como matéria-prima,</li>
+        <li>são organizados e limpos no meio do caminho,</li>
+        <li>e saem no final como produtos prontos para uso.</li>
+      </ul>
+      <p>
+        Neste projeto, o produto final são <strong>informações confiáveis para análise e decisão</strong>.
+        A arquitetura foi desenhada para que isso aconteça de forma automática, auditável e escalável.
+      </p>
+    </section>
+
+    <footer>
+      Arquivo gerado com base em <code>pipeline-dados/.claude/BOB.md</code> —
+      Arquitetura do projeto explicada para público leigo.
+    </footer>
+  </main>
+</body>
+</html>

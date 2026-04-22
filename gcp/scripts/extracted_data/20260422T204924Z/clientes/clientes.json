@@ -1,0 +1,502 @@
+[
+  {
+    "id":1,
+    "nome":"Ursula Campos",
+    "cpf":"104.332.181-00",
+    "email":"ursula605@email.com",
+    "cidade":"Fortaleza",
+    "estado":"CE",
+    "data_nasc":-252288000000,
+    "criado_em":"2022-12-06 15:24:52"
+  },
+  {
+    "id":2,
+    "nome":"Henrique Nunes",
+    "cpf":"890.838.637-86",
+    "email":"henrique604@email.com",
+    "cidade":"Porto Alegre",
+    "estado":"RS",
+    "data_nasc":-308534400000,
+    "criado_em":"2023-10-19 12:12:24"
+  },
+  {
+    "id":3,
+    "nome":"Karina Santos",
+    "cpf":"423.511.615-05",
+    "email":"karina868@email.com",
+    "cidade":"Salvador",
+    "estado":"BA",
+    "data_nasc":896140800000,
+    "criado_em":"2022-03-09 11:56:59"
+  },
+  {
+    "id":4,
+    "nome":"Xenia Correia",
+    "cpf":"781.618.495-60",
+    "email":"xenia592@email.com",
+    "cidade":"Curitiba",
+    "estado":"PR",
+    "data_nasc":1107302400000,
+    "criado_em":"2024-10-24 05:41:00"
+  },
+  {
+    "id":5,
+    "nome":"Henrique Nunes",
+    "cpf":"413.164.752-47",
+    "email":"henrique380@email.com",
+    "cidade":"Salvador",
+    "estado":"BA",
+    "data_nasc":121651200000,
+    "criado_em":"2024-12-26 05:45:27"
+  },
+  {
+    "id":6,
+    "nome":"Vitor Cardoso",
+    "cpf":"192.832.764-85",
+    "email":"vitor948@email.com",
+    "cidade":"Goiânia",
+    "estado":"GO",
+    "data_nasc":1094601600000,
+    "criado_em":"2024-11-29 12:16:09"
+  },
+  {
+    "id":7,
+    "nome":"Karina Santos",
+    "cpf":"030.564.139-58",
+    "email":"karina898@email.com",
+    "cidade":"Florianópolis",
+    "estado":"SC",
+    "data_nasc":325123200000,
+    "criado_em":"2024-02-15 12:41:25"
+  },
+  {
+    "id":8,
+    "nome":"Mariana Castro",
+    "cpf":"724.238.849-07",
+    "email":"mariana439@email.com",
+    "cidade":"Ribeirão Preto",
+    "estado":"SP",
+    "data_nasc":868665600000,
+    "criado_em":"2022-12-07 16:52:13"
+  },
+  {
+    "id":9,
+    "nome":"Eduarda Rocha",
+    "cpf":"871.012.269-90",
+    "email":"eduarda66@email.com",
+    "cidade":"Fortaleza",
+    "estado":"CE",
+    "data_nasc":466646400000,
+    "criado_em":"2024-04-01 22:48:45"
+  },
+  {
+    "id":10,
+    "nome":"Isabela Ferreira",
+    "cpf":"801.845.146-06",
+    "email":"isabela162@email.com",
+    "cidade":"Recife",
+    "estado":"PE",
+    "data_nasc":-284688000000,
+    "criado_em":"2023-02-14 03:51:19"
+  },
+  {
+    "id":11,
+    "nome":"Queila Ramos",
+    "cpf":"281.489.325-49",
+    "email":"queila781@email.com",
+    "cidade":"Belo Horizonte",
+    "estado":"MG",
+    "data_nasc":778377600000,
+    "criado_em":"2024-07-19 10:16:21"
+  },
+  {
+    "id":12,
+    "nome":"Karina Santos",
+    "cpf":"701.543.039-84",
+    "email":"karina970@email.com",
+    "cidade":"Rio de Janeiro",
+    "estado":"RJ",
+    "data_nasc":-127612800000,
+    "criado_em":"2025-06-21 15:33:07"
+  },
+  {
+    "id":13,
+    "nome":"Carla Souza",
+    "cpf":"822.782.489-79",
+    "email":"carla434@email.com",
+    "cidade":"Curitiba",
+    "estado":"PR",
+    "data_nasc":788140800000,
+    "criado_em":"2022-11-09 11:27:18"
+  },
+  {
+    "id":14,
+    "nome":"Wanda Dias",
+    "cpf":"465.787.133-10",
+    "email":"wanda66@email.com",
+    "cidade":"Salvador",
+    "estado":"BA",
+    "data_nasc":-258940800000,
+    "criado_em":"2022-12-24 11:17:56"
+  },
+  {
+    "id":15,
+    "nome":"Sabrina Moura",
+    "cpf":"301.031.051-07",
+    "email":"sabrina527@email.com",
+    "cidade":"Curitiba",
+    "estado":"PR",
+    "data_nasc":248486400000,
+    "criado_em":"2022-11-29 19:19:37"
+  },
+  {
+    "id":16,
+    "nome":"Rafael Torres",
+    "cpf":"299.737.631-90",
+    "email":"rafael100@email.com",
+    "cidade":"Goiânia",
+    "estado":"GO",
+    "data_nasc":550627200000,
+    "criado_em":"2023-10-01 15:00:13"
+  },
+  {
+    "id":17,
+    "nome":"Olivia Mendes",
+    "cpf":"010.651.333-83",
+    "email":"olivia550@email.com",
+    "cidade":"Recife",
+    "estado":"PE",
+    "data_nasc":-47001600000,
+    "criado_em":"2023-03-09 16:54:56"
+  },
+  {
+    "id":18,
+    "nome":"Olivia Mendes",
+    "cpf":"317.810.801-78",
+    "email":"olivia949@email.com",
+    "cidade":"São José dos Campos",
+    "estado":"SP",
+    "data_nasc":163987200000,
+    "criado_em":"2024-01-25 10:00:48"
+  },
+  {
+    "id":19,
+    "nome":"Paulo Gomes",
+    "cpf":"360.260.647-37",
+    "email":"paulo293@email.com",
+    "cidade":"Fortaleza",
+    "estado":"CE",
+    "data_nasc":1104019200000,
+    "criado_em":"2024-05-13 08:32:41"
+  },
+  {
+    "id":20,
+    "nome":"Vitor Cardoso",
+    "cpf":"723.430.980-26",
+    "email":"vitor766@email.com",
+    "cidade":"Salvador",
+    "estado":"BA",
+    "data_nasc":-219369600000,
+    "criado_em":"2024-01-11 15:57:51"
+  },
+  {
+    "id":21,
+    "nome":"Queila Ramos",
+    "cpf":"820.812.191-66",
+    "email":"queila692@email.com",
+    "cidade":"Campinas",
+    "estado":"SP",
+    "data_nasc":173664000000,
+    "criado_em":"2025-10-15 00:19:00"
+  },
+  {
+    "id":22,
+    "nome":"Sabrina Moura",
+    "cpf":"399.091.699-83",
+    "email":"sabrina536@email.com",
+    "cidade":"Salvador",
+    "estado":"BA",
+    "data_nasc":198979200000,
+    "criado_em":"2025-01-17 13:33:56"
+  },
+  {
+    "id":23,
+    "nome":"Karina Santos",
+    "cpf":"346.247.510-00",
+    "email":"karina470@email.com",
+    "cidade":"Belém",
+    "estado":"PA",
+    "data_nasc":823305600000,
+    "criado_em":"2024-04-15 04:27:48"
+  },
+  {
+    "id":24,
+    "nome":"Gabriela Alves",
+    "cpf":"842.513.542-73",
+    "email":"gabriela449@email.com",
+    "cidade":"Campinas",
+    "estado":"SP",
+    "data_nasc":787017600000,
+    "criado_em":"2024-08-08 04:59:59"
+  },
+  {
+    "id":25,
+    "nome":"Zara Nascimento",
+    "cpf":"808.412.411-04",
+    "email":"zara761@email.com",
+    "cidade":"Manaus",
+    "estado":"AM",
+    "data_nasc":-20390400000,
+    "criado_em":"2024-07-28 13:41:25"
+  },
+  {
+    "id":26,
+    "nome":"Gabriela Alves",
+    "cpf":"534.874.016-06",
+    "email":"gabriela850@email.com",
+    "cidade":"Porto Alegre",
+    "estado":"RS",
+    "data_nasc":-251596800000,
+    "criado_em":"2025-04-12 21:24:30"
+  },
+  {
+    "id":27,
+    "nome":"Eduarda Rocha",
+    "cpf":"427.868.011-25",
+    "email":"eduarda968@email.com",
+    "cidade":"Ribeirão Preto",
+    "estado":"SP",
+    "data_nasc":1079568000000,
+    "criado_em":"2022-02-25 23:13:34"
+  },
+  {
+    "id":28,
+    "nome":"Lucas Pereira",
+    "cpf":"982.620.450-17",
+    "email":"lucas921@email.com",
+    "cidade":"Salvador",
+    "estado":"BA",
+    "data_nasc":121564800000,
+    "criado_em":"2024-11-02 01:04:47"
+  },
+  {
+    "id":29,
+    "nome":"Diego Lima",
+    "cpf":"586.923.226-01",
+    "email":"diego26@email.com",
+    "cidade":"Belo Horizonte",
+    "estado":"MG",
+    "data_nasc":364953600000,
+    "criado_em":"2024-11-06 15:56:52"
+  },
+  {
+    "id":30,
+    "nome":"Xenia Correia",
+    "cpf":"342.160.733-87",
+    "email":"xenia837@email.com",
+    "cidade":"Ribeirão Preto",
+    "estado":"SP",
+    "data_nasc":613440000000,
+    "criado_em":"2025-06-28 15:48:48"
+  },
+  {
+    "id":31,
+    "nome":"Zara Nascimento",
+    "cpf":"330.365.414-03",
+    "email":"zara360@email.com",
+    "cidade":"Goiânia",
+    "estado":"GO",
+    "data_nasc":711763200000,
+    "criado_em":"2025-08-03 13:58:04"
+  },
+  {
+    "id":32,
+    "nome":"Rafael Torres",
+    "cpf":"501.429.401-43",
+    "email":"rafael611@email.com",
+    "cidade":"Fortaleza",
+    "estado":"CE",
+    "data_nasc":409708800000,
+    "criado_em":"2023-05-03 06:44:16"
+  },
+  {
+    "id":33,
+    "nome":"Nicolas Barbosa",
+    "cpf":"981.693.406-08",
+    "email":"nicolas2@email.com",
+    "cidade":"Manaus",
+    "estado":"AM",
+    "data_nasc":785635200000,
+    "criado_em":"2025-02-26 13:54:13"
+  },
+  {
+    "id":34,
+    "nome":"Xenia Correia",
+    "cpf":"356.159.514-60",
+    "email":"xenia520@email.com",
+    "cidade":"Porto Alegre",
+    "estado":"RS",
+    "data_nasc":1026345600000,
+    "criado_em":"2023-09-18 02:34:25"
+  },
+  {
+    "id":35,
+    "nome":"Wanda Dias",
+    "cpf":"482.366.299-70",
+    "email":"wanda309@email.com",
+    "cidade":"Fortaleza",
+    "estado":"CE",
+    "data_nasc":789696000000,
+    "criado_em":"2023-03-22 16:55:07"
+  },
+  {
+    "id":36,
+    "nome":"Gabriela Alves",
+    "cpf":"699.577.738-79",
+    "email":"gabriela485@email.com",
+    "cidade":"São José dos Campos",
+    "estado":"SP",
+    "data_nasc":26438400000,
+    "criado_em":"2023-03-17 20:19:26"
+  },
+  {
+    "id":37,
+    "nome":"Queila Ramos",
+    "cpf":"951.343.320-02",
+    "email":"queila48@email.com",
+    "cidade":"Curitiba",
+    "estado":"PR",
+    "data_nasc":657072000000,
+    "criado_em":"2025-04-08 19:21:33"
+  },
+  {
+    "id":38,
+    "nome":"Carla Souza",
+    "cpf":"769.367.632-51",
+    "email":"carla672@email.com",
+    "cidade":"Florianópolis",
+    "estado":"SC",
+    "data_nasc":-310867200000,
+    "criado_em":"2023-10-23 10:35:56"
+  },
+  {
+    "id":39,
+    "nome":"Henrique Nunes",
+    "cpf":"287.083.172-24",
+    "email":"henrique821@email.com",
+    "cidade":"Recife",
+    "estado":"PE",
+    "data_nasc":1032307200000,
+    "criado_em":"2024-07-14 00:04:17"
+  },
+  {
+    "id":40,
+    "nome":"Karina Santos",
+    "cpf":"798.687.277-23",
+    "email":"karina266@email.com",
+    "cidade":"São José dos Campos",
+    "estado":"SP",
+    "data_nasc":184723200000,
+    "criado_em":"2025-04-04 15:36:12"
+  },
+  {
+    "id":41,
+    "nome":"Yago Pinto",
+    "cpf":"873.471.434-03",
+    "email":"yago344@email.com",
+    "cidade":"Salvador",
+    "estado":"BA",
+    "data_nasc":760406400000,
+    "criado_em":"2022-08-23 07:22:28"
+  },
+  {
+    "id":42,
+    "nome":"Henrique Nunes",
+    "cpf":"623.166.587-92",
+    "email":"henrique426@email.com",
+    "cidade":"São Paulo",
+    "estado":"SP",
+    "data_nasc":111369600000,
+    "criado_em":"2025-11-06 14:49:24"
+  },
+  {
+    "id":43,
+    "nome":"Yago Pinto",
+    "cpf":"909.670.546-72",
+    "email":"yago874@email.com",
+    "cidade":"Ribeirão Preto",
+    "estado":"SP",
+    "data_nasc":527904000000,
+    "criado_em":"2025-02-15 05:08:34"
+  },
+  {
+    "id":44,
+    "nome":"Rafael Torres",
+    "cpf":"937.346.706-91",
+    "email":"rafael345@email.com",
+    "cidade":"Goiânia",
+    "estado":"GO",
+    "data_nasc":1059004800000,
+    "criado_em":"2022-09-14 09:18:48"
+  },
+  {
+    "id":45,
+    "nome":"Olivia Mendes",
+    "cpf":"298.069.901-29",
+    "email":"olivia659@email.com",
+    "cidade":"Fortaleza",
+    "estado":"CE",
+    "data_nasc":-44323200000,
+    "criado_em":"2022-03-20 02:44:49"
+  },
+  {
+    "id":46,
+    "nome":"Isabela Ferreira",
+    "cpf":"653.755.646-53",
+    "email":"isabela259@email.com",
+    "cidade":"Campinas",
+    "estado":"SP",
+    "data_nasc":-139449600000,
+    "criado_em":"2025-03-09 13:38:54"
+  },
+  {
+    "id":47,
+    "nome":"Rafael Torres",
+    "cpf":"053.100.330-25",
+    "email":"rafael637@email.com",
+    "cidade":"Belo Horizonte",
+    "estado":"MG",
+    "data_nasc":164160000000,
+    "criado_em":"2024-11-05 23:14:05"
+  },
+  {
+    "id":48,
+    "nome":"Diego Lima",
+    "cpf":"937.452.991-24",
+    "email":"diego797@email.com",
+    "cidade":"Campinas",
+    "estado":"SP",
+    "data_nasc":10627200000,
+    "criado_em":"2024-06-17 22:55:50"
+  },
+  {
+    "id":49,
+    "nome":"Ana Silva",
+    "cpf":"496.631.931-58",
+    "email":"ana714@email.com",
+    "cidade":"São José dos Campos",
+    "estado":"SP",
+    "data_nasc":311904000000,
+    "criado_em":"2025-06-05 08:15:33"
+  },
+  {
+    "id":50,
+    "nome":"Diego Lima",
+    "cpf":"905.865.185-17",
+    "email":"diego13@email.com",
+    "cidade":"Campinas",
+    "estado":"SP",
+    "data_nasc":523497600000,
+    "criado_em":"2023-11-05 10:55:25"
+  }
+]

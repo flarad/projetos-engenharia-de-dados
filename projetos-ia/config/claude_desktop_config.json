@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "gcp-mcp-server": {
+      "command": "python",
+      "args": [
+        "-m",
+        "src.gcp_mcp_server"
+      ],
+      "cwd": "C:/Users/FlavioRibeiro/OneDrive - IBM/Área de Trabalho/semana-ai-data-engineer-main/mcp-server",
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "path/to/your/service-account-key.json",
+        "GOOGLE_CLOUD_PROJECT": "your-project-id"
+      }
+    }
+  }
+}

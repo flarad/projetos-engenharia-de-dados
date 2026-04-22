@@ -1,0 +1,1802 @@
+[
+  {
+    "id":1,
+    "cliente_id":24,
+    "valor":3179.11,
+    "categoria":"serviços",
+    "status":"aprovada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2024-11-07 12:08:15"
+  },
+  {
+    "id":2,
+    "cliente_id":12,
+    "valor":3669.57,
+    "categoria":"entretenimento",
+    "status":"cancelada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2025-04-16 00:32:24"
+  },
+  {
+    "id":3,
+    "cliente_id":50,
+    "valor":2419.59,
+    "categoria":"educação",
+    "status":"cancelada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2024-02-21 22:30:39"
+  },
+  {
+    "id":4,
+    "cliente_id":21,
+    "valor":4258.46,
+    "categoria":"eletrônicos",
+    "status":"aprovada",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2024-12-01 07:07:00"
+  },
+  {
+    "id":5,
+    "cliente_id":16,
+    "valor":3752.88,
+    "categoria":"educação",
+    "status":"aprovada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2023-02-14 14:00:48"
+  },
+  {
+    "id":6,
+    "cliente_id":32,
+    "valor":4254.66,
+    "categoria":"vestuário",
+    "status":"pendente",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2023-11-26 12:24:04"
+  },
+  {
+    "id":7,
+    "cliente_id":23,
+    "valor":3989.37,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-07-15 02:16:10"
+  },
+  {
+    "id":8,
+    "cliente_id":45,
+    "valor":4400.26,
+    "categoria":"alimentação",
+    "status":"cancelada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2023-10-24 19:05:59"
+  },
+  {
+    "id":9,
+    "cliente_id":6,
+    "valor":1210.33,
+    "categoria":"educação",
+    "status":"pendente",
+    "descricao":"Compra em educação",
+    "realizada_em":"2025-05-12 10:28:09"
+  },
+  {
+    "id":10,
+    "cliente_id":49,
+    "valor":1205.18,
+    "categoria":"serviços",
+    "status":"pendente",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2024-11-27 05:09:29"
+  },
+  {
+    "id":11,
+    "cliente_id":2,
+    "valor":469.71,
+    "categoria":"saúde",
+    "status":"pendente",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2025-12-10 15:41:40"
+  },
+  {
+    "id":12,
+    "cliente_id":16,
+    "valor":1534.19,
+    "categoria":"transporte",
+    "status":"pendente",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-05-09 18:58:02"
+  },
+  {
+    "id":13,
+    "cliente_id":34,
+    "valor":1721.72,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-12-27 20:19:53"
+  },
+  {
+    "id":14,
+    "cliente_id":30,
+    "valor":1357.96,
+    "categoria":"entretenimento",
+    "status":"aprovada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2023-07-07 10:22:38"
+  },
+  {
+    "id":15,
+    "cliente_id":47,
+    "valor":966.77,
+    "categoria":"eletrônicos",
+    "status":"cancelada",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2025-12-08 03:09:44"
+  },
+  {
+    "id":16,
+    "cliente_id":12,
+    "valor":961.56,
+    "categoria":"serviços",
+    "status":"aprovada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2025-07-04 21:23:34"
+  },
+  {
+    "id":17,
+    "cliente_id":49,
+    "valor":2625.04,
+    "categoria":"entretenimento",
+    "status":"aprovada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2023-10-29 13:13:40"
+  },
+  {
+    "id":18,
+    "cliente_id":19,
+    "valor":1141.05,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2023-01-22 23:29:21"
+  },
+  {
+    "id":19,
+    "cliente_id":46,
+    "valor":2672.47,
+    "categoria":"entretenimento",
+    "status":"aprovada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2023-03-26 16:52:38"
+  },
+  {
+    "id":20,
+    "cliente_id":36,
+    "valor":1463.93,
+    "categoria":"vestuário",
+    "status":"pendente",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2023-06-09 08:44:40"
+  },
+  {
+    "id":21,
+    "cliente_id":1,
+    "valor":2871.88,
+    "categoria":"serviços",
+    "status":"pendente",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2024-11-15 05:52:01"
+  },
+  {
+    "id":22,
+    "cliente_id":22,
+    "valor":925.71,
+    "categoria":"alimentação",
+    "status":"aprovada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2025-01-12 03:02:06"
+  },
+  {
+    "id":23,
+    "cliente_id":8,
+    "valor":4110.65,
+    "categoria":"educação",
+    "status":"pendente",
+    "descricao":"Compra em educação",
+    "realizada_em":"2023-04-26 01:59:00"
+  },
+  {
+    "id":24,
+    "cliente_id":37,
+    "valor":3148.45,
+    "categoria":"alimentação",
+    "status":"aprovada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2023-08-20 18:29:20"
+  },
+  {
+    "id":25,
+    "cliente_id":37,
+    "valor":4744.93,
+    "categoria":"eletrônicos",
+    "status":"aprovada",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2023-07-04 00:11:39"
+  },
+  {
+    "id":26,
+    "cliente_id":36,
+    "valor":3822.63,
+    "categoria":"saúde",
+    "status":"cancelada",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2024-08-13 21:31:14"
+  },
+  {
+    "id":27,
+    "cliente_id":29,
+    "valor":4542.07,
+    "categoria":"entretenimento",
+    "status":"cancelada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2024-10-28 03:56:06"
+  },
+  {
+    "id":28,
+    "cliente_id":20,
+    "valor":2844.74,
+    "categoria":"alimentação",
+    "status":"cancelada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2023-06-04 03:41:44"
+  },
+  {
+    "id":29,
+    "cliente_id":49,
+    "valor":1042.69,
+    "categoria":"saúde",
+    "status":"aprovada",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2025-10-22 22:32:44"
+  },
+  {
+    "id":30,
+    "cliente_id":6,
+    "valor":789.34,
+    "categoria":"vestuário",
+    "status":"cancelada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2023-04-27 14:37:16"
+  },
+  {
+    "id":31,
+    "cliente_id":11,
+    "valor":18.36,
+    "categoria":"serviços",
+    "status":"cancelada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2024-12-30 23:36:25"
+  },
+  {
+    "id":32,
+    "cliente_id":19,
+    "valor":168.0,
+    "categoria":"entretenimento",
+    "status":"aprovada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2025-12-28 01:16:32"
+  },
+  {
+    "id":33,
+    "cliente_id":30,
+    "valor":360.47,
+    "categoria":"saúde",
+    "status":"aprovada",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2025-08-28 23:51:05"
+  },
+  {
+    "id":34,
+    "cliente_id":38,
+    "valor":3306.95,
+    "categoria":"saúde",
+    "status":"pendente",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2023-06-28 07:10:14"
+  },
+  {
+    "id":35,
+    "cliente_id":35,
+    "valor":1127.7,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2023-08-09 22:57:11"
+  },
+  {
+    "id":36,
+    "cliente_id":5,
+    "valor":302.83,
+    "categoria":"entretenimento",
+    "status":"cancelada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2025-06-03 05:34:36"
+  },
+  {
+    "id":37,
+    "cliente_id":19,
+    "valor":2198.13,
+    "categoria":"serviços",
+    "status":"aprovada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2025-12-22 23:57:45"
+  },
+  {
+    "id":38,
+    "cliente_id":26,
+    "valor":4712.73,
+    "categoria":"serviços",
+    "status":"pendente",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2023-05-05 23:05:22"
+  },
+  {
+    "id":39,
+    "cliente_id":39,
+    "valor":204.06,
+    "categoria":"educação",
+    "status":"aprovada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2025-07-26 20:04:33"
+  },
+  {
+    "id":40,
+    "cliente_id":17,
+    "valor":134.17,
+    "categoria":"saúde",
+    "status":"cancelada",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2025-07-01 01:31:45"
+  },
+  {
+    "id":41,
+    "cliente_id":2,
+    "valor":4996.86,
+    "categoria":"entretenimento",
+    "status":"cancelada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2023-03-04 11:56:43"
+  },
+  {
+    "id":42,
+    "cliente_id":49,
+    "valor":3781.81,
+    "categoria":"serviços",
+    "status":"cancelada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2025-10-09 02:02:03"
+  },
+  {
+    "id":43,
+    "cliente_id":29,
+    "valor":4579.87,
+    "categoria":"vestuário",
+    "status":"cancelada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2024-11-08 02:58:12"
+  },
+  {
+    "id":44,
+    "cliente_id":41,
+    "valor":4071.34,
+    "categoria":"eletrônicos",
+    "status":"pendente",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2024-06-24 12:55:42"
+  },
+  {
+    "id":45,
+    "cliente_id":27,
+    "valor":1669.54,
+    "categoria":"eletrônicos",
+    "status":"aprovada",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2024-05-27 07:58:18"
+  },
+  {
+    "id":46,
+    "cliente_id":27,
+    "valor":3469.21,
+    "categoria":"entretenimento",
+    "status":"pendente",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2025-05-04 13:05:17"
+  },
+  {
+    "id":47,
+    "cliente_id":3,
+    "valor":2276.4,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2024-05-17 04:31:13"
+  },
+  {
+    "id":48,
+    "cliente_id":8,
+    "valor":4850.1,
+    "categoria":"educação",
+    "status":"cancelada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2023-01-02 18:54:53"
+  },
+  {
+    "id":49,
+    "cliente_id":43,
+    "valor":4346.62,
+    "categoria":"serviços",
+    "status":"pendente",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2023-03-26 04:52:29"
+  },
+  {
+    "id":50,
+    "cliente_id":13,
+    "valor":2594.09,
+    "categoria":"serviços",
+    "status":"pendente",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2023-03-22 04:13:35"
+  },
+  {
+    "id":51,
+    "cliente_id":14,
+    "valor":1338.68,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2024-11-11 14:09:06"
+  },
+  {
+    "id":52,
+    "cliente_id":45,
+    "valor":2425.65,
+    "categoria":"alimentação",
+    "status":"cancelada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2024-01-07 17:39:21"
+  },
+  {
+    "id":53,
+    "cliente_id":46,
+    "valor":795.94,
+    "categoria":"alimentação",
+    "status":"cancelada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2024-09-25 18:59:43"
+  },
+  {
+    "id":54,
+    "cliente_id":6,
+    "valor":1127.16,
+    "categoria":"eletrônicos",
+    "status":"pendente",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2023-07-02 11:27:19"
+  },
+  {
+    "id":55,
+    "cliente_id":42,
+    "valor":4160.72,
+    "categoria":"serviços",
+    "status":"aprovada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2025-03-01 12:07:25"
+  },
+  {
+    "id":56,
+    "cliente_id":46,
+    "valor":1370.48,
+    "categoria":"serviços",
+    "status":"pendente",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2024-01-14 14:56:48"
+  },
+  {
+    "id":57,
+    "cliente_id":30,
+    "valor":2758.02,
+    "categoria":"educação",
+    "status":"aprovada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2025-07-20 02:24:59"
+  },
+  {
+    "id":58,
+    "cliente_id":33,
+    "valor":3731.98,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2024-03-05 03:14:58"
+  },
+  {
+    "id":59,
+    "cliente_id":50,
+    "valor":3950.29,
+    "categoria":"educação",
+    "status":"aprovada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2025-02-27 17:49:57"
+  },
+  {
+    "id":60,
+    "cliente_id":18,
+    "valor":4102.82,
+    "categoria":"entretenimento",
+    "status":"aprovada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2025-06-30 18:37:27"
+  },
+  {
+    "id":61,
+    "cliente_id":38,
+    "valor":4993.52,
+    "categoria":"serviços",
+    "status":"aprovada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2024-11-24 16:29:36"
+  },
+  {
+    "id":62,
+    "cliente_id":35,
+    "valor":2423.8,
+    "categoria":"transporte",
+    "status":"cancelada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-04-24 04:32:28"
+  },
+  {
+    "id":63,
+    "cliente_id":25,
+    "valor":2278.99,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-12-19 12:37:34"
+  },
+  {
+    "id":64,
+    "cliente_id":16,
+    "valor":2860.56,
+    "categoria":"saúde",
+    "status":"pendente",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2023-03-09 19:17:21"
+  },
+  {
+    "id":65,
+    "cliente_id":21,
+    "valor":3724.06,
+    "categoria":"educação",
+    "status":"pendente",
+    "descricao":"Compra em educação",
+    "realizada_em":"2025-10-28 00:06:46"
+  },
+  {
+    "id":66,
+    "cliente_id":42,
+    "valor":4903.21,
+    "categoria":"serviços",
+    "status":"aprovada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2023-07-16 02:48:07"
+  },
+  {
+    "id":67,
+    "cliente_id":33,
+    "valor":4825.98,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2024-11-14 23:48:19"
+  },
+  {
+    "id":68,
+    "cliente_id":7,
+    "valor":2631.6,
+    "categoria":"serviços",
+    "status":"aprovada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2023-08-12 22:30:12"
+  },
+  {
+    "id":69,
+    "cliente_id":27,
+    "valor":4354.44,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2024-12-30 07:52:41"
+  },
+  {
+    "id":70,
+    "cliente_id":17,
+    "valor":1695.77,
+    "categoria":"educação",
+    "status":"aprovada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2024-05-25 09:48:46"
+  },
+  {
+    "id":71,
+    "cliente_id":44,
+    "valor":4296.55,
+    "categoria":"educação",
+    "status":"aprovada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2025-08-31 16:46:01"
+  },
+  {
+    "id":72,
+    "cliente_id":46,
+    "valor":4436.87,
+    "categoria":"serviços",
+    "status":"cancelada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2023-02-25 18:24:55"
+  },
+  {
+    "id":73,
+    "cliente_id":40,
+    "valor":346.69,
+    "categoria":"entretenimento",
+    "status":"aprovada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2023-05-21 09:35:08"
+  },
+  {
+    "id":74,
+    "cliente_id":28,
+    "valor":4890.82,
+    "categoria":"eletrônicos",
+    "status":"pendente",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2023-09-16 10:31:43"
+  },
+  {
+    "id":75,
+    "cliente_id":45,
+    "valor":1500.53,
+    "categoria":"alimentação",
+    "status":"aprovada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2024-05-18 21:33:50"
+  },
+  {
+    "id":76,
+    "cliente_id":4,
+    "valor":1470.08,
+    "categoria":"transporte",
+    "status":"pendente",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2023-08-15 03:14:07"
+  },
+  {
+    "id":77,
+    "cliente_id":16,
+    "valor":2657.64,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2023-09-29 23:03:31"
+  },
+  {
+    "id":78,
+    "cliente_id":6,
+    "valor":3048.8,
+    "categoria":"educação",
+    "status":"cancelada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2025-11-27 05:06:11"
+  },
+  {
+    "id":79,
+    "cliente_id":16,
+    "valor":2490.35,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2024-12-17 08:54:53"
+  },
+  {
+    "id":80,
+    "cliente_id":41,
+    "valor":1273.36,
+    "categoria":"entretenimento",
+    "status":"aprovada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2024-12-23 17:53:54"
+  },
+  {
+    "id":81,
+    "cliente_id":19,
+    "valor":3388.99,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2024-11-17 04:52:47"
+  },
+  {
+    "id":82,
+    "cliente_id":23,
+    "valor":4937.33,
+    "categoria":"entretenimento",
+    "status":"pendente",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2025-12-08 08:45:11"
+  },
+  {
+    "id":83,
+    "cliente_id":17,
+    "valor":2286.44,
+    "categoria":"entretenimento",
+    "status":"aprovada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2024-08-20 14:24:13"
+  },
+  {
+    "id":84,
+    "cliente_id":31,
+    "valor":537.63,
+    "categoria":"educação",
+    "status":"cancelada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2024-07-11 14:58:02"
+  },
+  {
+    "id":85,
+    "cliente_id":37,
+    "valor":1482.59,
+    "categoria":"entretenimento",
+    "status":"aprovada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2025-10-19 12:35:10"
+  },
+  {
+    "id":86,
+    "cliente_id":26,
+    "valor":1375.76,
+    "categoria":"alimentação",
+    "status":"cancelada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2025-02-10 15:20:07"
+  },
+  {
+    "id":87,
+    "cliente_id":19,
+    "valor":3879.05,
+    "categoria":"saúde",
+    "status":"cancelada",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2024-07-01 07:28:38"
+  },
+  {
+    "id":88,
+    "cliente_id":15,
+    "valor":3184.27,
+    "categoria":"entretenimento",
+    "status":"aprovada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2025-09-02 22:47:13"
+  },
+  {
+    "id":89,
+    "cliente_id":7,
+    "valor":4516.6,
+    "categoria":"alimentação",
+    "status":"aprovada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2024-11-15 19:04:47"
+  },
+  {
+    "id":90,
+    "cliente_id":3,
+    "valor":2899.39,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2024-04-03 10:30:54"
+  },
+  {
+    "id":91,
+    "cliente_id":21,
+    "valor":3737.92,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2023-07-25 07:16:27"
+  },
+  {
+    "id":92,
+    "cliente_id":35,
+    "valor":4382.04,
+    "categoria":"transporte",
+    "status":"cancelada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-02-18 12:15:52"
+  },
+  {
+    "id":93,
+    "cliente_id":18,
+    "valor":4152.38,
+    "categoria":"entretenimento",
+    "status":"pendente",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2024-04-03 11:40:14"
+  },
+  {
+    "id":94,
+    "cliente_id":48,
+    "valor":4351.76,
+    "categoria":"eletrônicos",
+    "status":"pendente",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2023-04-27 23:21:49"
+  },
+  {
+    "id":95,
+    "cliente_id":10,
+    "valor":3771.23,
+    "categoria":"saúde",
+    "status":"pendente",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2025-05-15 18:07:13"
+  },
+  {
+    "id":96,
+    "cliente_id":24,
+    "valor":455.97,
+    "categoria":"educação",
+    "status":"aprovada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2024-02-15 19:43:49"
+  },
+  {
+    "id":97,
+    "cliente_id":35,
+    "valor":622.2,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-06-27 01:58:47"
+  },
+  {
+    "id":98,
+    "cliente_id":25,
+    "valor":4112.15,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-11-14 07:43:49"
+  },
+  {
+    "id":99,
+    "cliente_id":15,
+    "valor":2359.56,
+    "categoria":"transporte",
+    "status":"cancelada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2023-12-10 21:10:02"
+  },
+  {
+    "id":100,
+    "cliente_id":42,
+    "valor":320.71,
+    "categoria":"serviços",
+    "status":"aprovada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2025-10-05 13:24:03"
+  },
+  {
+    "id":101,
+    "cliente_id":27,
+    "valor":587.68,
+    "categoria":"alimentação",
+    "status":"aprovada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2024-04-17 19:32:02"
+  },
+  {
+    "id":102,
+    "cliente_id":32,
+    "valor":584.91,
+    "categoria":"saúde",
+    "status":"cancelada",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2023-07-30 17:55:20"
+  },
+  {
+    "id":103,
+    "cliente_id":25,
+    "valor":2270.5,
+    "categoria":"educação",
+    "status":"cancelada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2023-08-29 01:01:52"
+  },
+  {
+    "id":104,
+    "cliente_id":27,
+    "valor":3275.68,
+    "categoria":"serviços",
+    "status":"cancelada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2024-09-25 23:39:46"
+  },
+  {
+    "id":105,
+    "cliente_id":18,
+    "valor":168.39,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2024-11-19 18:31:10"
+  },
+  {
+    "id":106,
+    "cliente_id":29,
+    "valor":4752.07,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-12-01 04:00:47"
+  },
+  {
+    "id":107,
+    "cliente_id":24,
+    "valor":2724.06,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2024-09-10 11:43:18"
+  },
+  {
+    "id":108,
+    "cliente_id":18,
+    "valor":952.9,
+    "categoria":"eletrônicos",
+    "status":"pendente",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2023-05-23 09:49:58"
+  },
+  {
+    "id":109,
+    "cliente_id":43,
+    "valor":1064.26,
+    "categoria":"alimentação",
+    "status":"aprovada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2024-06-02 02:07:21"
+  },
+  {
+    "id":110,
+    "cliente_id":16,
+    "valor":4943.17,
+    "categoria":"saúde",
+    "status":"aprovada",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2025-05-10 22:21:50"
+  },
+  {
+    "id":111,
+    "cliente_id":14,
+    "valor":2933.4,
+    "categoria":"saúde",
+    "status":"aprovada",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2023-08-18 05:13:06"
+  },
+  {
+    "id":112,
+    "cliente_id":39,
+    "valor":19.16,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2025-04-19 04:41:31"
+  },
+  {
+    "id":113,
+    "cliente_id":17,
+    "valor":3992.78,
+    "categoria":"eletrônicos",
+    "status":"aprovada",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2023-07-24 17:58:50"
+  },
+  {
+    "id":114,
+    "cliente_id":1,
+    "valor":1794.06,
+    "categoria":"saúde",
+    "status":"cancelada",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2024-05-17 23:04:30"
+  },
+  {
+    "id":115,
+    "cliente_id":2,
+    "valor":875.19,
+    "categoria":"alimentação",
+    "status":"aprovada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2024-10-15 22:32:49"
+  },
+  {
+    "id":116,
+    "cliente_id":34,
+    "valor":572.56,
+    "categoria":"eletrônicos",
+    "status":"pendente",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2024-11-27 08:54:40"
+  },
+  {
+    "id":117,
+    "cliente_id":50,
+    "valor":1813.02,
+    "categoria":"eletrônicos",
+    "status":"pendente",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2025-02-21 16:28:04"
+  },
+  {
+    "id":118,
+    "cliente_id":15,
+    "valor":4726.41,
+    "categoria":"alimentação",
+    "status":"cancelada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2024-04-13 13:35:37"
+  },
+  {
+    "id":119,
+    "cliente_id":30,
+    "valor":3217.84,
+    "categoria":"alimentação",
+    "status":"aprovada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2025-01-14 01:44:23"
+  },
+  {
+    "id":120,
+    "cliente_id":26,
+    "valor":2133.81,
+    "categoria":"eletrônicos",
+    "status":"pendente",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2024-11-20 01:12:08"
+  },
+  {
+    "id":121,
+    "cliente_id":5,
+    "valor":4495.94,
+    "categoria":"transporte",
+    "status":"cancelada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2023-08-19 10:17:09"
+  },
+  {
+    "id":122,
+    "cliente_id":5,
+    "valor":635.2,
+    "categoria":"transporte",
+    "status":"pendente",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-07-17 00:22:57"
+  },
+  {
+    "id":123,
+    "cliente_id":34,
+    "valor":1477.72,
+    "categoria":"educação",
+    "status":"aprovada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2025-12-26 04:13:59"
+  },
+  {
+    "id":124,
+    "cliente_id":8,
+    "valor":4263.85,
+    "categoria":"saúde",
+    "status":"pendente",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2024-12-02 11:11:14"
+  },
+  {
+    "id":125,
+    "cliente_id":15,
+    "valor":2071.58,
+    "categoria":"serviços",
+    "status":"pendente",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2024-10-08 05:13:05"
+  },
+  {
+    "id":126,
+    "cliente_id":47,
+    "valor":479.86,
+    "categoria":"educação",
+    "status":"aprovada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2025-10-30 05:01:06"
+  },
+  {
+    "id":127,
+    "cliente_id":17,
+    "valor":1874.26,
+    "categoria":"vestuário",
+    "status":"pendente",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2023-04-15 06:54:40"
+  },
+  {
+    "id":128,
+    "cliente_id":6,
+    "valor":4158.87,
+    "categoria":"eletrônicos",
+    "status":"pendente",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2023-05-31 00:10:58"
+  },
+  {
+    "id":129,
+    "cliente_id":48,
+    "valor":3694.55,
+    "categoria":"vestuário",
+    "status":"cancelada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2023-04-04 04:15:10"
+  },
+  {
+    "id":130,
+    "cliente_id":38,
+    "valor":4782.38,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2024-09-30 04:03:21"
+  },
+  {
+    "id":131,
+    "cliente_id":23,
+    "valor":4367.8,
+    "categoria":"educação",
+    "status":"aprovada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2024-03-22 19:36:05"
+  },
+  {
+    "id":132,
+    "cliente_id":39,
+    "valor":1565.37,
+    "categoria":"eletrônicos",
+    "status":"cancelada",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2025-02-27 05:42:39"
+  },
+  {
+    "id":133,
+    "cliente_id":14,
+    "valor":777.72,
+    "categoria":"serviços",
+    "status":"aprovada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2023-06-18 02:40:25"
+  },
+  {
+    "id":134,
+    "cliente_id":23,
+    "valor":4226.79,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2024-03-08 17:46:32"
+  },
+  {
+    "id":135,
+    "cliente_id":37,
+    "valor":1134.44,
+    "categoria":"educação",
+    "status":"cancelada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2025-08-23 19:32:36"
+  },
+  {
+    "id":136,
+    "cliente_id":40,
+    "valor":3375.83,
+    "categoria":"alimentação",
+    "status":"cancelada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2025-10-18 21:43:32"
+  },
+  {
+    "id":137,
+    "cliente_id":45,
+    "valor":1340.63,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2025-12-27 14:30:32"
+  },
+  {
+    "id":138,
+    "cliente_id":49,
+    "valor":1548.07,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2023-01-10 11:38:25"
+  },
+  {
+    "id":139,
+    "cliente_id":12,
+    "valor":4349.09,
+    "categoria":"educação",
+    "status":"aprovada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2023-08-09 09:28:13"
+  },
+  {
+    "id":140,
+    "cliente_id":48,
+    "valor":3167.06,
+    "categoria":"alimentação",
+    "status":"aprovada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2025-04-04 01:49:41"
+  },
+  {
+    "id":141,
+    "cliente_id":14,
+    "valor":1883.71,
+    "categoria":"serviços",
+    "status":"aprovada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2023-09-02 12:38:35"
+  },
+  {
+    "id":142,
+    "cliente_id":24,
+    "valor":1561.32,
+    "categoria":"transporte",
+    "status":"cancelada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-07-15 04:50:00"
+  },
+  {
+    "id":143,
+    "cliente_id":6,
+    "valor":4416.41,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2025-08-17 18:40:37"
+  },
+  {
+    "id":144,
+    "cliente_id":4,
+    "valor":3370.8,
+    "categoria":"entretenimento",
+    "status":"pendente",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2025-10-25 06:51:47"
+  },
+  {
+    "id":145,
+    "cliente_id":28,
+    "valor":2430.39,
+    "categoria":"serviços",
+    "status":"pendente",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2024-02-29 08:23:53"
+  },
+  {
+    "id":146,
+    "cliente_id":14,
+    "valor":3775.19,
+    "categoria":"eletrônicos",
+    "status":"aprovada",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2024-10-29 20:20:31"
+  },
+  {
+    "id":147,
+    "cliente_id":8,
+    "valor":1419.53,
+    "categoria":"serviços",
+    "status":"cancelada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2025-11-02 08:30:16"
+  },
+  {
+    "id":148,
+    "cliente_id":20,
+    "valor":231.81,
+    "categoria":"educação",
+    "status":"cancelada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2023-03-27 02:25:10"
+  },
+  {
+    "id":149,
+    "cliente_id":1,
+    "valor":1025.89,
+    "categoria":"saúde",
+    "status":"aprovada",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2024-02-01 22:27:27"
+  },
+  {
+    "id":150,
+    "cliente_id":19,
+    "valor":1643.64,
+    "categoria":"alimentação",
+    "status":"pendente",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2024-10-30 23:58:57"
+  },
+  {
+    "id":151,
+    "cliente_id":12,
+    "valor":650.15,
+    "categoria":"saúde",
+    "status":"cancelada",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2025-05-17 22:43:27"
+  },
+  {
+    "id":152,
+    "cliente_id":43,
+    "valor":4031.16,
+    "categoria":"eletrônicos",
+    "status":"pendente",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2023-03-07 17:08:33"
+  },
+  {
+    "id":153,
+    "cliente_id":28,
+    "valor":98.6,
+    "categoria":"eletrônicos",
+    "status":"aprovada",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2025-06-13 09:51:26"
+  },
+  {
+    "id":154,
+    "cliente_id":28,
+    "valor":2868.56,
+    "categoria":"educação",
+    "status":"aprovada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2023-06-28 21:58:28"
+  },
+  {
+    "id":155,
+    "cliente_id":26,
+    "valor":109.16,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-08-18 05:22:48"
+  },
+  {
+    "id":156,
+    "cliente_id":30,
+    "valor":4160.14,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2024-11-09 09:47:42"
+  },
+  {
+    "id":157,
+    "cliente_id":7,
+    "valor":1220.12,
+    "categoria":"educação",
+    "status":"cancelada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2023-05-03 04:10:33"
+  },
+  {
+    "id":158,
+    "cliente_id":26,
+    "valor":4352.4,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2024-06-01 09:41:53"
+  },
+  {
+    "id":159,
+    "cliente_id":50,
+    "valor":844.65,
+    "categoria":"eletrônicos",
+    "status":"cancelada",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2025-03-03 04:23:27"
+  },
+  {
+    "id":160,
+    "cliente_id":13,
+    "valor":4529.18,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-09-29 15:51:29"
+  },
+  {
+    "id":161,
+    "cliente_id":10,
+    "valor":1184.93,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2023-11-03 10:49:33"
+  },
+  {
+    "id":162,
+    "cliente_id":12,
+    "valor":3013.38,
+    "categoria":"eletrônicos",
+    "status":"aprovada",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2025-09-02 11:37:37"
+  },
+  {
+    "id":163,
+    "cliente_id":32,
+    "valor":2321.98,
+    "categoria":"serviços",
+    "status":"cancelada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2025-09-25 20:28:22"
+  },
+  {
+    "id":164,
+    "cliente_id":41,
+    "valor":4931.74,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2023-08-23 12:05:59"
+  },
+  {
+    "id":165,
+    "cliente_id":29,
+    "valor":346.02,
+    "categoria":"serviços",
+    "status":"aprovada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2024-03-02 16:34:35"
+  },
+  {
+    "id":166,
+    "cliente_id":38,
+    "valor":285.52,
+    "categoria":"eletrônicos",
+    "status":"aprovada",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2024-12-18 07:00:27"
+  },
+  {
+    "id":167,
+    "cliente_id":29,
+    "valor":192.81,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2023-04-30 04:44:20"
+  },
+  {
+    "id":168,
+    "cliente_id":42,
+    "valor":4321.06,
+    "categoria":"eletrônicos",
+    "status":"cancelada",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2025-07-11 20:54:03"
+  },
+  {
+    "id":169,
+    "cliente_id":33,
+    "valor":1925.11,
+    "categoria":"alimentação",
+    "status":"pendente",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2025-06-07 00:54:21"
+  },
+  {
+    "id":170,
+    "cliente_id":42,
+    "valor":945.07,
+    "categoria":"serviços",
+    "status":"cancelada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2023-08-23 08:30:30"
+  },
+  {
+    "id":171,
+    "cliente_id":4,
+    "valor":2254.91,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-02-22 18:57:00"
+  },
+  {
+    "id":172,
+    "cliente_id":42,
+    "valor":866.76,
+    "categoria":"saúde",
+    "status":"pendente",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2024-11-13 14:49:54"
+  },
+  {
+    "id":173,
+    "cliente_id":34,
+    "valor":2615.6,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2024-08-02 04:55:45"
+  },
+  {
+    "id":174,
+    "cliente_id":19,
+    "valor":1939.76,
+    "categoria":"transporte",
+    "status":"cancelada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2023-03-23 08:19:40"
+  },
+  {
+    "id":175,
+    "cliente_id":41,
+    "valor":3237.64,
+    "categoria":"eletrônicos",
+    "status":"aprovada",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2023-05-27 19:26:13"
+  },
+  {
+    "id":176,
+    "cliente_id":36,
+    "valor":3392.83,
+    "categoria":"entretenimento",
+    "status":"aprovada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2025-10-16 22:28:59"
+  },
+  {
+    "id":177,
+    "cliente_id":39,
+    "valor":4366.16,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-06-24 06:06:13"
+  },
+  {
+    "id":178,
+    "cliente_id":43,
+    "valor":711.29,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-10-16 03:29:33"
+  },
+  {
+    "id":179,
+    "cliente_id":45,
+    "valor":3311.7,
+    "categoria":"vestuário",
+    "status":"cancelada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2023-05-12 14:33:13"
+  },
+  {
+    "id":180,
+    "cliente_id":20,
+    "valor":2796.26,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-11-06 23:45:00"
+  },
+  {
+    "id":181,
+    "cliente_id":45,
+    "valor":4144.82,
+    "categoria":"eletrônicos",
+    "status":"pendente",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2025-02-28 21:49:29"
+  },
+  {
+    "id":182,
+    "cliente_id":24,
+    "valor":96.04,
+    "categoria":"entretenimento",
+    "status":"aprovada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2023-11-29 17:40:52"
+  },
+  {
+    "id":183,
+    "cliente_id":22,
+    "valor":4737.66,
+    "categoria":"serviços",
+    "status":"aprovada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2023-12-18 22:08:12"
+  },
+  {
+    "id":184,
+    "cliente_id":9,
+    "valor":778.8,
+    "categoria":"entretenimento",
+    "status":"aprovada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2025-02-27 16:02:39"
+  },
+  {
+    "id":185,
+    "cliente_id":50,
+    "valor":2700.62,
+    "categoria":"alimentação",
+    "status":"aprovada",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2025-08-18 01:52:59"
+  },
+  {
+    "id":186,
+    "cliente_id":9,
+    "valor":2987.65,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2023-10-08 22:25:34"
+  },
+  {
+    "id":187,
+    "cliente_id":45,
+    "valor":3855.86,
+    "categoria":"vestuário",
+    "status":"pendente",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2023-03-09 20:58:18"
+  },
+  {
+    "id":188,
+    "cliente_id":27,
+    "valor":1824.31,
+    "categoria":"saúde",
+    "status":"pendente",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2025-08-06 12:38:50"
+  },
+  {
+    "id":189,
+    "cliente_id":19,
+    "valor":3762.44,
+    "categoria":"serviços",
+    "status":"aprovada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2025-04-09 13:22:43"
+  },
+  {
+    "id":190,
+    "cliente_id":16,
+    "valor":1550.48,
+    "categoria":"serviços",
+    "status":"aprovada",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2024-07-25 10:06:17"
+  },
+  {
+    "id":191,
+    "cliente_id":44,
+    "valor":4734.97,
+    "categoria":"serviços",
+    "status":"pendente",
+    "descricao":"Compra em serviços",
+    "realizada_em":"2024-03-13 17:12:41"
+  },
+  {
+    "id":192,
+    "cliente_id":50,
+    "valor":1912.07,
+    "categoria":"educação",
+    "status":"aprovada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2023-11-07 05:16:15"
+  },
+  {
+    "id":193,
+    "cliente_id":39,
+    "valor":696.16,
+    "categoria":"entretenimento",
+    "status":"aprovada",
+    "descricao":"Compra em entretenimento",
+    "realizada_em":"2025-09-23 00:53:13"
+  },
+  {
+    "id":194,
+    "cliente_id":31,
+    "valor":4370.34,
+    "categoria":"eletrônicos",
+    "status":"cancelada",
+    "descricao":"Compra em eletrônicos",
+    "realizada_em":"2023-07-13 16:19:27"
+  },
+  {
+    "id":195,
+    "cliente_id":19,
+    "valor":423.87,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2024-11-28 23:50:04"
+  },
+  {
+    "id":196,
+    "cliente_id":33,
+    "valor":740.86,
+    "categoria":"educação",
+    "status":"aprovada",
+    "descricao":"Compra em educação",
+    "realizada_em":"2023-12-11 22:10:36"
+  },
+  {
+    "id":197,
+    "cliente_id":29,
+    "valor":4422.84,
+    "categoria":"alimentação",
+    "status":"pendente",
+    "descricao":"Compra em alimentação",
+    "realizada_em":"2023-03-24 17:33:38"
+  },
+  {
+    "id":198,
+    "cliente_id":26,
+    "valor":2512.02,
+    "categoria":"saúde",
+    "status":"pendente",
+    "descricao":"Compra em saúde",
+    "realizada_em":"2023-05-07 18:28:16"
+  },
+  {
+    "id":199,
+    "cliente_id":24,
+    "valor":1126.35,
+    "categoria":"transporte",
+    "status":"aprovada",
+    "descricao":"Compra em transporte",
+    "realizada_em":"2025-10-06 16:17:26"
+  },
+  {
+    "id":200,
+    "cliente_id":22,
+    "valor":3957.15,
+    "categoria":"vestuário",
+    "status":"aprovada",
+    "descricao":"Compra em vestuário",
+    "realizada_em":"2024-03-21 15:38:20"
+  }
+]

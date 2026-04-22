@@ -1,0 +1,4002 @@
+[
+  {
+    "id":1,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":8.3529,
+    "unidade":"m\/s²",
+    "lida_em":"2024-04-17 19:16:59"
+  },
+  {
+    "id":2,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":5.3832,
+    "unidade":"m\/s²",
+    "lida_em":"2024-01-05 01:53:21"
+  },
+  {
+    "id":3,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":15.5701,
+    "unidade":"°C",
+    "lida_em":"2024-06-16 12:05:44"
+  },
+  {
+    "id":4,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":61.1603,
+    "unidade":"%",
+    "lida_em":"2025-07-18 20:38:20"
+  },
+  {
+    "id":5,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":1.3342,
+    "unidade":"m\/s²",
+    "lida_em":"2024-08-11 18:36:09"
+  },
+  {
+    "id":6,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":42.5863,
+    "unidade":"%",
+    "lida_em":"2024-02-07 02:06:51"
+  },
+  {
+    "id":7,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":51.4869,
+    "unidade":"%",
+    "lida_em":"2025-09-08 15:21:07"
+  },
+  {
+    "id":8,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":0.7537,
+    "unidade":"m\/s²",
+    "lida_em":"2025-10-11 20:59:22"
+  },
+  {
+    "id":9,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":7.1609,
+    "unidade":"m\/s²",
+    "lida_em":"2024-01-13 18:22:37"
+  },
+  {
+    "id":10,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":73.8908,
+    "unidade":"%",
+    "lida_em":"2024-08-14 05:42:12"
+  },
+  {
+    "id":11,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":0.0188,
+    "unidade":"m\/s²",
+    "lida_em":"2024-10-01 00:58:03"
+  },
+  {
+    "id":12,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":62.7998,
+    "unidade":"%",
+    "lida_em":"2024-05-25 11:47:03"
+  },
+  {
+    "id":13,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":30.7045,
+    "unidade":"°C",
+    "lida_em":"2024-10-07 02:08:28"
+  },
+  {
+    "id":14,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":43.6021,
+    "unidade":"°C",
+    "lida_em":"2025-02-26 14:25:22"
+  },
+  {
+    "id":15,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":26.7136,
+    "unidade":"°C",
+    "lida_em":"2024-12-31 03:57:11"
+  },
+  {
+    "id":16,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":34.0701,
+    "unidade":"°C",
+    "lida_em":"2024-10-16 22:51:39"
+  },
+  {
+    "id":17,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1032.3122,
+    "unidade":"hPa",
+    "lida_em":"2024-10-04 08:42:44"
+  },
+  {
+    "id":18,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":25.3441,
+    "unidade":"°C",
+    "lida_em":"2025-07-23 07:00:39"
+  },
+  {
+    "id":19,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":38.145,
+    "unidade":"°C",
+    "lida_em":"2025-07-25 00:52:43"
+  },
+  {
+    "id":20,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":989.3387,
+    "unidade":"hPa",
+    "lida_em":"2024-09-30 15:19:48"
+  },
+  {
+    "id":21,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1036.9456,
+    "unidade":"hPa",
+    "lida_em":"2024-05-15 23:53:52"
+  },
+  {
+    "id":22,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":11.7698,
+    "unidade":"m\/s²",
+    "lida_em":"2025-01-06 16:28:03"
+  },
+  {
+    "id":23,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":80.8623,
+    "unidade":"%",
+    "lida_em":"2024-02-19 00:16:45"
+  },
+  {
+    "id":24,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":0.4438,
+    "unidade":"m\/s²",
+    "lida_em":"2024-06-05 13:55:42"
+  },
+  {
+    "id":25,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":38.7333,
+    "unidade":"°C",
+    "lida_em":"2025-11-19 00:19:46"
+  },
+  {
+    "id":26,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":24.4679,
+    "unidade":"°C",
+    "lida_em":"2024-08-28 20:14:00"
+  },
+  {
+    "id":27,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":11.8695,
+    "unidade":"m\/s²",
+    "lida_em":"2025-02-25 18:49:33"
+  },
+  {
+    "id":28,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":3.0398,
+    "unidade":"m\/s²",
+    "lida_em":"2025-08-08 02:21:37"
+  },
+  {
+    "id":29,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":41.4583,
+    "unidade":"%",
+    "lida_em":"2025-10-31 15:25:37"
+  },
+  {
+    "id":30,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":40.9739,
+    "unidade":"°C",
+    "lida_em":"2024-09-14 19:31:28"
+  },
+  {
+    "id":31,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":988.7133,
+    "unidade":"hPa",
+    "lida_em":"2024-10-12 20:22:28"
+  },
+  {
+    "id":32,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":10.6738,
+    "unidade":"m\/s²",
+    "lida_em":"2025-07-31 08:15:35"
+  },
+  {
+    "id":33,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":10.7356,
+    "unidade":"m\/s²",
+    "lida_em":"2024-10-27 07:34:51"
+  },
+  {
+    "id":34,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1048.1607,
+    "unidade":"hPa",
+    "lida_em":"2025-01-20 09:53:54"
+  },
+  {
+    "id":35,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":4.4082,
+    "unidade":"m\/s²",
+    "lida_em":"2025-09-11 06:34:45"
+  },
+  {
+    "id":36,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1036.0804,
+    "unidade":"hPa",
+    "lida_em":"2025-07-18 17:46:41"
+  },
+  {
+    "id":37,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":0.9471,
+    "unidade":"m\/s²",
+    "lida_em":"2025-04-12 22:32:36"
+  },
+  {
+    "id":38,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":60.9106,
+    "unidade":"%",
+    "lida_em":"2024-09-06 11:48:54"
+  },
+  {
+    "id":39,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":17.4021,
+    "unidade":"°C",
+    "lida_em":"2025-05-28 08:25:38"
+  },
+  {
+    "id":40,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1001.4547,
+    "unidade":"hPa",
+    "lida_em":"2025-04-13 01:40:52"
+  },
+  {
+    "id":41,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":1.9997,
+    "unidade":"m\/s²",
+    "lida_em":"2024-12-10 19:03:07"
+  },
+  {
+    "id":42,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1011.2991,
+    "unidade":"hPa",
+    "lida_em":"2025-07-18 12:48:08"
+  },
+  {
+    "id":43,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1023.0396,
+    "unidade":"hPa",
+    "lida_em":"2024-12-03 19:52:43"
+  },
+  {
+    "id":44,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1024.7629,
+    "unidade":"hPa",
+    "lida_em":"2025-09-06 18:12:57"
+  },
+  {
+    "id":45,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":17.2512,
+    "unidade":"°C",
+    "lida_em":"2025-05-10 04:05:42"
+  },
+  {
+    "id":46,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":4.3597,
+    "unidade":"m\/s²",
+    "lida_em":"2025-09-14 05:30:40"
+  },
+  {
+    "id":47,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":91.4592,
+    "unidade":"%",
+    "lida_em":"2024-04-20 21:36:07"
+  },
+  {
+    "id":48,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":0.4176,
+    "unidade":"m\/s²",
+    "lida_em":"2024-02-22 05:19:14"
+  },
+  {
+    "id":49,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":78.3887,
+    "unidade":"%",
+    "lida_em":"2024-10-11 12:51:27"
+  },
+  {
+    "id":50,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1006.7998,
+    "unidade":"hPa",
+    "lida_em":"2025-03-16 14:12:23"
+  },
+  {
+    "id":51,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":33.1528,
+    "unidade":"°C",
+    "lida_em":"2025-06-11 10:38:03"
+  },
+  {
+    "id":52,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":11.3859,
+    "unidade":"m\/s²",
+    "lida_em":"2024-10-15 22:49:55"
+  },
+  {
+    "id":53,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":9.157,
+    "unidade":"m\/s²",
+    "lida_em":"2025-03-21 18:40:38"
+  },
+  {
+    "id":54,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":59.7095,
+    "unidade":"%",
+    "lida_em":"2024-11-05 03:53:32"
+  },
+  {
+    "id":55,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1025.4693,
+    "unidade":"hPa",
+    "lida_em":"2024-07-12 21:05:54"
+  },
+  {
+    "id":56,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":15.7774,
+    "unidade":"°C",
+    "lida_em":"2024-05-24 12:11:13"
+  },
+  {
+    "id":57,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":6.2129,
+    "unidade":"m\/s²",
+    "lida_em":"2025-12-10 13:39:59"
+  },
+  {
+    "id":58,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":22.8533,
+    "unidade":"°C",
+    "lida_em":"2024-07-21 04:09:10"
+  },
+  {
+    "id":59,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":2.5748,
+    "unidade":"m\/s²",
+    "lida_em":"2025-04-20 06:13:02"
+  },
+  {
+    "id":60,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1028.5786,
+    "unidade":"hPa",
+    "lida_em":"2025-01-16 12:38:07"
+  },
+  {
+    "id":61,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":29.1978,
+    "unidade":"%",
+    "lida_em":"2025-10-24 09:50:03"
+  },
+  {
+    "id":62,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":28.5613,
+    "unidade":"°C",
+    "lida_em":"2025-11-29 00:35:28"
+  },
+  {
+    "id":63,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":11.9671,
+    "unidade":"m\/s²",
+    "lida_em":"2025-09-21 13:03:41"
+  },
+  {
+    "id":64,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1026.7488,
+    "unidade":"hPa",
+    "lida_em":"2025-07-05 02:47:36"
+  },
+  {
+    "id":65,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":31.4999,
+    "unidade":"°C",
+    "lida_em":"2024-08-13 12:44:42"
+  },
+  {
+    "id":66,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1039.5953,
+    "unidade":"hPa",
+    "lida_em":"2025-07-06 21:05:00"
+  },
+  {
+    "id":67,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":79.5272,
+    "unidade":"%",
+    "lida_em":"2025-01-30 03:53:40"
+  },
+  {
+    "id":68,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":29.1022,
+    "unidade":"%",
+    "lida_em":"2024-06-05 02:32:44"
+  },
+  {
+    "id":69,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":37.7552,
+    "unidade":"%",
+    "lida_em":"2025-01-18 17:14:11"
+  },
+  {
+    "id":70,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":25.8269,
+    "unidade":"°C",
+    "lida_em":"2025-03-20 12:01:26"
+  },
+  {
+    "id":71,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1012.7184,
+    "unidade":"hPa",
+    "lida_em":"2025-03-04 11:26:39"
+  },
+  {
+    "id":72,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":65.8961,
+    "unidade":"%",
+    "lida_em":"2024-03-07 23:10:23"
+  },
+  {
+    "id":73,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":24.2787,
+    "unidade":"°C",
+    "lida_em":"2025-07-10 20:36:39"
+  },
+  {
+    "id":74,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":6.3083,
+    "unidade":"m\/s²",
+    "lida_em":"2025-08-20 10:15:59"
+  },
+  {
+    "id":75,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":9.8801,
+    "unidade":"m\/s²",
+    "lida_em":"2024-02-27 06:48:46"
+  },
+  {
+    "id":76,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":92.9285,
+    "unidade":"%",
+    "lida_em":"2025-05-13 22:03:33"
+  },
+  {
+    "id":77,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":28.4992,
+    "unidade":"°C",
+    "lida_em":"2025-06-12 06:09:01"
+  },
+  {
+    "id":78,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":988.9834,
+    "unidade":"hPa",
+    "lida_em":"2025-10-05 22:40:53"
+  },
+  {
+    "id":79,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":77.5836,
+    "unidade":"%",
+    "lida_em":"2024-04-10 05:20:55"
+  },
+  {
+    "id":80,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":6.0344,
+    "unidade":"m\/s²",
+    "lida_em":"2025-11-05 08:38:16"
+  },
+  {
+    "id":81,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":39.9417,
+    "unidade":"°C",
+    "lida_em":"2025-02-06 10:07:25"
+  },
+  {
+    "id":82,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":42.8093,
+    "unidade":"%",
+    "lida_em":"2024-05-05 19:16:58"
+  },
+  {
+    "id":83,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1045.4316,
+    "unidade":"hPa",
+    "lida_em":"2024-06-24 03:04:14"
+  },
+  {
+    "id":84,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1046.3238,
+    "unidade":"hPa",
+    "lida_em":"2025-02-07 00:57:21"
+  },
+  {
+    "id":85,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1039.2154,
+    "unidade":"hPa",
+    "lida_em":"2024-07-13 15:37:17"
+  },
+  {
+    "id":86,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":67.6293,
+    "unidade":"%",
+    "lida_em":"2025-03-03 20:25:41"
+  },
+  {
+    "id":87,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":988.7619,
+    "unidade":"hPa",
+    "lida_em":"2024-08-23 05:03:35"
+  },
+  {
+    "id":88,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":30.0772,
+    "unidade":"°C",
+    "lida_em":"2024-05-10 23:36:03"
+  },
+  {
+    "id":89,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":32.84,
+    "unidade":"%",
+    "lida_em":"2025-04-30 01:08:08"
+  },
+  {
+    "id":90,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1038.9771,
+    "unidade":"hPa",
+    "lida_em":"2025-03-13 18:36:06"
+  },
+  {
+    "id":91,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":39.7571,
+    "unidade":"°C",
+    "lida_em":"2024-01-23 00:55:12"
+  },
+  {
+    "id":92,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":16.3639,
+    "unidade":"°C",
+    "lida_em":"2025-05-13 05:33:51"
+  },
+  {
+    "id":93,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1025.5791,
+    "unidade":"hPa",
+    "lida_em":"2025-08-18 17:09:07"
+  },
+  {
+    "id":94,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":7.4173,
+    "unidade":"m\/s²",
+    "lida_em":"2024-01-24 12:34:12"
+  },
+  {
+    "id":95,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":10.668,
+    "unidade":"m\/s²",
+    "lida_em":"2025-02-27 18:18:05"
+  },
+  {
+    "id":96,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1024.9335,
+    "unidade":"hPa",
+    "lida_em":"2024-08-22 15:26:32"
+  },
+  {
+    "id":97,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":2.9385,
+    "unidade":"m\/s²",
+    "lida_em":"2025-09-19 02:04:55"
+  },
+  {
+    "id":98,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":3.5692,
+    "unidade":"m\/s²",
+    "lida_em":"2024-02-26 16:18:56"
+  },
+  {
+    "id":99,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":19.7424,
+    "unidade":"°C",
+    "lida_em":"2024-11-18 19:45:03"
+  },
+  {
+    "id":100,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":5.5733,
+    "unidade":"m\/s²",
+    "lida_em":"2024-09-21 05:38:56"
+  },
+  {
+    "id":101,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":43.4437,
+    "unidade":"%",
+    "lida_em":"2025-07-11 23:15:17"
+  },
+  {
+    "id":102,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1031.394,
+    "unidade":"hPa",
+    "lida_em":"2025-10-30 14:03:11"
+  },
+  {
+    "id":103,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1048.2762,
+    "unidade":"hPa",
+    "lida_em":"2024-04-11 13:39:27"
+  },
+  {
+    "id":104,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1016.0486,
+    "unidade":"hPa",
+    "lida_em":"2024-03-23 11:24:43"
+  },
+  {
+    "id":105,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":996.9217,
+    "unidade":"hPa",
+    "lida_em":"2024-04-05 03:58:26"
+  },
+  {
+    "id":106,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1011.4717,
+    "unidade":"hPa",
+    "lida_em":"2024-04-19 10:08:58"
+  },
+  {
+    "id":107,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":16.5182,
+    "unidade":"°C",
+    "lida_em":"2024-10-25 09:04:18"
+  },
+  {
+    "id":108,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":2.9792,
+    "unidade":"m\/s²",
+    "lida_em":"2025-11-03 02:30:03"
+  },
+  {
+    "id":109,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":81.0108,
+    "unidade":"%",
+    "lida_em":"2025-12-26 06:23:24"
+  },
+  {
+    "id":110,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":993.2884,
+    "unidade":"hPa",
+    "lida_em":"2024-05-03 18:21:28"
+  },
+  {
+    "id":111,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":11.9516,
+    "unidade":"m\/s²",
+    "lida_em":"2024-12-28 14:03:52"
+  },
+  {
+    "id":112,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":10.5489,
+    "unidade":"m\/s²",
+    "lida_em":"2025-01-21 07:39:14"
+  },
+  {
+    "id":113,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":17.7015,
+    "unidade":"°C",
+    "lida_em":"2024-11-01 10:33:56"
+  },
+  {
+    "id":114,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":11.6002,
+    "unidade":"m\/s²",
+    "lida_em":"2024-06-16 02:34:57"
+  },
+  {
+    "id":115,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":983.4061,
+    "unidade":"hPa",
+    "lida_em":"2024-08-06 12:51:44"
+  },
+  {
+    "id":116,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":7.1702,
+    "unidade":"m\/s²",
+    "lida_em":"2025-10-16 15:51:22"
+  },
+  {
+    "id":117,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":3.429,
+    "unidade":"m\/s²",
+    "lida_em":"2024-01-07 08:26:16"
+  },
+  {
+    "id":118,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":27.9278,
+    "unidade":"°C",
+    "lida_em":"2025-11-16 10:10:01"
+  },
+  {
+    "id":119,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1030.9256,
+    "unidade":"hPa",
+    "lida_em":"2025-08-16 07:19:19"
+  },
+  {
+    "id":120,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":4.3912,
+    "unidade":"m\/s²",
+    "lida_em":"2024-11-07 03:22:57"
+  },
+  {
+    "id":121,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":32.1084,
+    "unidade":"°C",
+    "lida_em":"2024-05-31 04:38:16"
+  },
+  {
+    "id":122,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1018.7256,
+    "unidade":"hPa",
+    "lida_em":"2024-02-27 02:43:52"
+  },
+  {
+    "id":123,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":6.0511,
+    "unidade":"m\/s²",
+    "lida_em":"2025-08-16 17:31:31"
+  },
+  {
+    "id":124,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1037.7718,
+    "unidade":"hPa",
+    "lida_em":"2025-04-29 02:03:54"
+  },
+  {
+    "id":125,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":18.8599,
+    "unidade":"°C",
+    "lida_em":"2024-03-16 02:16:24"
+  },
+  {
+    "id":126,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":4.4784,
+    "unidade":"m\/s²",
+    "lida_em":"2024-09-20 09:00:29"
+  },
+  {
+    "id":127,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1032.8476,
+    "unidade":"hPa",
+    "lida_em":"2024-06-03 14:42:28"
+  },
+  {
+    "id":128,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":6.0009,
+    "unidade":"m\/s²",
+    "lida_em":"2024-02-05 04:30:56"
+  },
+  {
+    "id":129,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":19.1111,
+    "unidade":"°C",
+    "lida_em":"2024-09-15 16:19:43"
+  },
+  {
+    "id":130,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":6.232,
+    "unidade":"m\/s²",
+    "lida_em":"2024-04-25 16:27:18"
+  },
+  {
+    "id":131,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":44.5974,
+    "unidade":"%",
+    "lida_em":"2025-04-21 04:25:05"
+  },
+  {
+    "id":132,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":991.3751,
+    "unidade":"hPa",
+    "lida_em":"2025-04-23 20:24:07"
+  },
+  {
+    "id":133,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1021.5607,
+    "unidade":"hPa",
+    "lida_em":"2025-01-29 01:02:12"
+  },
+  {
+    "id":134,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":8.5049,
+    "unidade":"m\/s²",
+    "lida_em":"2024-08-20 20:30:04"
+  },
+  {
+    "id":135,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":9.789,
+    "unidade":"m\/s²",
+    "lida_em":"2024-10-13 02:41:14"
+  },
+  {
+    "id":136,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1027.1664,
+    "unidade":"hPa",
+    "lida_em":"2024-11-19 12:52:24"
+  },
+  {
+    "id":137,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1035.7728,
+    "unidade":"hPa",
+    "lida_em":"2025-07-17 09:01:23"
+  },
+  {
+    "id":138,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":32.9073,
+    "unidade":"°C",
+    "lida_em":"2024-07-25 05:50:45"
+  },
+  {
+    "id":139,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":74.105,
+    "unidade":"%",
+    "lida_em":"2025-03-29 05:39:44"
+  },
+  {
+    "id":140,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":2.0461,
+    "unidade":"m\/s²",
+    "lida_em":"2025-05-03 13:52:49"
+  },
+  {
+    "id":141,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":1.7733,
+    "unidade":"m\/s²",
+    "lida_em":"2025-06-12 17:40:08"
+  },
+  {
+    "id":142,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":22.3678,
+    "unidade":"%",
+    "lida_em":"2025-06-28 02:39:22"
+  },
+  {
+    "id":143,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":20.7235,
+    "unidade":"°C",
+    "lida_em":"2024-12-08 13:33:17"
+  },
+  {
+    "id":144,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1009.3146,
+    "unidade":"hPa",
+    "lida_em":"2024-11-16 18:08:03"
+  },
+  {
+    "id":145,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":50.7783,
+    "unidade":"%",
+    "lida_em":"2025-08-24 22:31:50"
+  },
+  {
+    "id":146,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":10.4738,
+    "unidade":"m\/s²",
+    "lida_em":"2025-07-25 13:00:03"
+  },
+  {
+    "id":147,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":36.1733,
+    "unidade":"°C",
+    "lida_em":"2025-02-06 20:57:21"
+  },
+  {
+    "id":148,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":62.0665,
+    "unidade":"%",
+    "lida_em":"2025-05-29 08:48:08"
+  },
+  {
+    "id":149,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":6.3057,
+    "unidade":"m\/s²",
+    "lida_em":"2024-08-31 16:46:20"
+  },
+  {
+    "id":150,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":54.4748,
+    "unidade":"%",
+    "lida_em":"2025-02-18 02:12:31"
+  },
+  {
+    "id":151,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1018.2391,
+    "unidade":"hPa",
+    "lida_em":"2025-06-08 23:06:12"
+  },
+  {
+    "id":152,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1022.7054,
+    "unidade":"hPa",
+    "lida_em":"2024-05-29 08:03:49"
+  },
+  {
+    "id":153,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":40.9255,
+    "unidade":"%",
+    "lida_em":"2024-08-19 20:25:39"
+  },
+  {
+    "id":154,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":90.6114,
+    "unidade":"%",
+    "lida_em":"2024-08-19 03:56:15"
+  },
+  {
+    "id":155,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1029.3431,
+    "unidade":"hPa",
+    "lida_em":"2025-06-20 03:00:16"
+  },
+  {
+    "id":156,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":3.8045,
+    "unidade":"m\/s²",
+    "lida_em":"2024-09-27 22:09:44"
+  },
+  {
+    "id":157,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1000.1453,
+    "unidade":"hPa",
+    "lida_em":"2025-03-21 10:22:56"
+  },
+  {
+    "id":158,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":10.7491,
+    "unidade":"m\/s²",
+    "lida_em":"2024-11-02 10:37:04"
+  },
+  {
+    "id":159,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1046.8226,
+    "unidade":"hPa",
+    "lida_em":"2025-09-16 23:07:34"
+  },
+  {
+    "id":160,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":41.7839,
+    "unidade":"%",
+    "lida_em":"2024-08-11 09:49:05"
+  },
+  {
+    "id":161,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":25.3909,
+    "unidade":"°C",
+    "lida_em":"2024-12-09 14:29:18"
+  },
+  {
+    "id":162,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1032.3137,
+    "unidade":"hPa",
+    "lida_em":"2024-06-15 05:00:11"
+  },
+  {
+    "id":163,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":82.0964,
+    "unidade":"%",
+    "lida_em":"2024-07-29 14:16:48"
+  },
+  {
+    "id":164,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":989.6091,
+    "unidade":"hPa",
+    "lida_em":"2025-04-23 05:03:06"
+  },
+  {
+    "id":165,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":38.1844,
+    "unidade":"%",
+    "lida_em":"2025-06-04 06:36:36"
+  },
+  {
+    "id":166,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":67.8458,
+    "unidade":"%",
+    "lida_em":"2024-02-10 18:30:18"
+  },
+  {
+    "id":167,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":27.399,
+    "unidade":"°C",
+    "lida_em":"2025-07-11 04:31:24"
+  },
+  {
+    "id":168,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":1.2065,
+    "unidade":"m\/s²",
+    "lida_em":"2025-08-21 16:07:14"
+  },
+  {
+    "id":169,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":20.3886,
+    "unidade":"%",
+    "lida_em":"2025-03-03 11:18:55"
+  },
+  {
+    "id":170,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":50.5181,
+    "unidade":"%",
+    "lida_em":"2025-12-27 06:15:41"
+  },
+  {
+    "id":171,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":5.7294,
+    "unidade":"m\/s²",
+    "lida_em":"2024-06-03 22:07:43"
+  },
+  {
+    "id":172,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1002.4817,
+    "unidade":"hPa",
+    "lida_em":"2025-05-16 16:24:35"
+  },
+  {
+    "id":173,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":42.2381,
+    "unidade":"°C",
+    "lida_em":"2024-03-10 11:40:07"
+  },
+  {
+    "id":174,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":60.1364,
+    "unidade":"%",
+    "lida_em":"2025-07-15 15:53:25"
+  },
+  {
+    "id":175,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":42.3969,
+    "unidade":"°C",
+    "lida_em":"2024-05-15 23:26:38"
+  },
+  {
+    "id":176,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":10.5869,
+    "unidade":"m\/s²",
+    "lida_em":"2024-05-16 12:56:20"
+  },
+  {
+    "id":177,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":44.9152,
+    "unidade":"°C",
+    "lida_em":"2024-11-04 08:30:54"
+  },
+  {
+    "id":178,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":2.2357,
+    "unidade":"m\/s²",
+    "lida_em":"2025-08-04 18:25:53"
+  },
+  {
+    "id":179,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1041.372,
+    "unidade":"hPa",
+    "lida_em":"2024-01-08 04:45:09"
+  },
+  {
+    "id":180,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1019.7573,
+    "unidade":"hPa",
+    "lida_em":"2024-03-24 08:13:47"
+  },
+  {
+    "id":181,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":999.9193,
+    "unidade":"hPa",
+    "lida_em":"2025-05-13 02:55:47"
+  },
+  {
+    "id":182,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":10.6711,
+    "unidade":"m\/s²",
+    "lida_em":"2024-04-14 05:40:05"
+  },
+  {
+    "id":183,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":3.274,
+    "unidade":"m\/s²",
+    "lida_em":"2025-09-20 05:23:00"
+  },
+  {
+    "id":184,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":24.9205,
+    "unidade":"°C",
+    "lida_em":"2025-07-21 21:03:01"
+  },
+  {
+    "id":185,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":7.7794,
+    "unidade":"m\/s²",
+    "lida_em":"2025-07-12 03:38:27"
+  },
+  {
+    "id":186,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":21.0563,
+    "unidade":"%",
+    "lida_em":"2024-09-18 20:13:35"
+  },
+  {
+    "id":187,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1019.7447,
+    "unidade":"hPa",
+    "lida_em":"2025-08-11 04:46:25"
+  },
+  {
+    "id":188,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":33.1621,
+    "unidade":"%",
+    "lida_em":"2025-10-26 23:43:39"
+  },
+  {
+    "id":189,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":9.9239,
+    "unidade":"m\/s²",
+    "lida_em":"2025-02-04 05:31:39"
+  },
+  {
+    "id":190,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":986.0716,
+    "unidade":"hPa",
+    "lida_em":"2025-06-03 19:50:00"
+  },
+  {
+    "id":191,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":20.5434,
+    "unidade":"°C",
+    "lida_em":"2024-04-19 05:11:43"
+  },
+  {
+    "id":192,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":3.8832,
+    "unidade":"m\/s²",
+    "lida_em":"2024-07-11 15:55:58"
+  },
+  {
+    "id":193,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":22.8236,
+    "unidade":"°C",
+    "lida_em":"2024-07-01 22:26:03"
+  },
+  {
+    "id":194,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":9.0451,
+    "unidade":"m\/s²",
+    "lida_em":"2024-09-13 00:39:39"
+  },
+  {
+    "id":195,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1020.7723,
+    "unidade":"hPa",
+    "lida_em":"2025-03-20 23:12:28"
+  },
+  {
+    "id":196,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":22.8466,
+    "unidade":"°C",
+    "lida_em":"2024-10-06 06:32:12"
+  },
+  {
+    "id":197,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":24.6593,
+    "unidade":"%",
+    "lida_em":"2024-04-01 19:52:15"
+  },
+  {
+    "id":198,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":3.6817,
+    "unidade":"m\/s²",
+    "lida_em":"2024-11-10 21:30:48"
+  },
+  {
+    "id":199,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1028.3203,
+    "unidade":"hPa",
+    "lida_em":"2025-05-11 02:26:31"
+  },
+  {
+    "id":200,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1005.7281,
+    "unidade":"hPa",
+    "lida_em":"2024-06-20 12:55:41"
+  },
+  {
+    "id":201,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":91.802,
+    "unidade":"%",
+    "lida_em":"2025-01-06 09:57:24"
+  },
+  {
+    "id":202,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":54.1234,
+    "unidade":"%",
+    "lida_em":"2025-04-15 11:47:32"
+  },
+  {
+    "id":203,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1009.1092,
+    "unidade":"hPa",
+    "lida_em":"2025-03-02 14:28:23"
+  },
+  {
+    "id":204,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":9.0882,
+    "unidade":"m\/s²",
+    "lida_em":"2025-09-14 22:16:12"
+  },
+  {
+    "id":205,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":77.1395,
+    "unidade":"%",
+    "lida_em":"2025-06-12 10:29:33"
+  },
+  {
+    "id":206,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":30.7652,
+    "unidade":"°C",
+    "lida_em":"2025-02-14 05:51:38"
+  },
+  {
+    "id":207,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":985.4672,
+    "unidade":"hPa",
+    "lida_em":"2025-03-14 04:52:02"
+  },
+  {
+    "id":208,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":16.8527,
+    "unidade":"°C",
+    "lida_em":"2025-03-01 08:55:18"
+  },
+  {
+    "id":209,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":62.9526,
+    "unidade":"%",
+    "lida_em":"2024-04-26 09:27:03"
+  },
+  {
+    "id":210,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":44.6088,
+    "unidade":"%",
+    "lida_em":"2025-02-08 03:52:09"
+  },
+  {
+    "id":211,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":1.3949,
+    "unidade":"m\/s²",
+    "lida_em":"2024-06-08 12:57:40"
+  },
+  {
+    "id":212,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":1.0913,
+    "unidade":"m\/s²",
+    "lida_em":"2025-01-31 10:05:10"
+  },
+  {
+    "id":213,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":9.7043,
+    "unidade":"m\/s²",
+    "lida_em":"2024-12-18 04:35:26"
+  },
+  {
+    "id":214,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":58.4936,
+    "unidade":"%",
+    "lida_em":"2024-12-20 19:20:26"
+  },
+  {
+    "id":215,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":31.7639,
+    "unidade":"°C",
+    "lida_em":"2025-06-06 13:17:56"
+  },
+  {
+    "id":216,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1030.6296,
+    "unidade":"hPa",
+    "lida_em":"2024-11-03 13:01:08"
+  },
+  {
+    "id":217,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1037.1517,
+    "unidade":"hPa",
+    "lida_em":"2025-08-02 06:48:11"
+  },
+  {
+    "id":218,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":63.3733,
+    "unidade":"%",
+    "lida_em":"2024-02-05 04:15:47"
+  },
+  {
+    "id":219,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":4.1343,
+    "unidade":"m\/s²",
+    "lida_em":"2024-02-19 12:34:15"
+  },
+  {
+    "id":220,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":43.0375,
+    "unidade":"°C",
+    "lida_em":"2024-02-23 14:36:36"
+  },
+  {
+    "id":221,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":0.3808,
+    "unidade":"m\/s²",
+    "lida_em":"2024-11-13 13:49:55"
+  },
+  {
+    "id":222,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":77.6729,
+    "unidade":"%",
+    "lida_em":"2025-08-17 20:03:45"
+  },
+  {
+    "id":223,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":4.4935,
+    "unidade":"m\/s²",
+    "lida_em":"2025-11-23 07:39:45"
+  },
+  {
+    "id":224,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":5.3824,
+    "unidade":"m\/s²",
+    "lida_em":"2025-12-13 08:15:50"
+  },
+  {
+    "id":225,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":4.5077,
+    "unidade":"m\/s²",
+    "lida_em":"2025-06-14 07:00:58"
+  },
+  {
+    "id":226,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":69.0151,
+    "unidade":"%",
+    "lida_em":"2024-09-27 02:54:02"
+  },
+  {
+    "id":227,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":20.3542,
+    "unidade":"°C",
+    "lida_em":"2025-02-21 07:13:26"
+  },
+  {
+    "id":228,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":6.3461,
+    "unidade":"m\/s²",
+    "lida_em":"2025-07-19 08:15:32"
+  },
+  {
+    "id":229,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":82.6116,
+    "unidade":"%",
+    "lida_em":"2025-08-10 08:12:21"
+  },
+  {
+    "id":230,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":44.3547,
+    "unidade":"°C",
+    "lida_em":"2024-12-25 15:01:05"
+  },
+  {
+    "id":231,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":6.3832,
+    "unidade":"m\/s²",
+    "lida_em":"2025-10-01 12:33:03"
+  },
+  {
+    "id":232,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":38.5634,
+    "unidade":"%",
+    "lida_em":"2024-09-25 20:53:06"
+  },
+  {
+    "id":233,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":40.6737,
+    "unidade":"%",
+    "lida_em":"2025-12-29 02:35:44"
+  },
+  {
+    "id":234,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":15.9665,
+    "unidade":"°C",
+    "lida_em":"2025-05-27 18:58:36"
+  },
+  {
+    "id":235,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":7.3791,
+    "unidade":"m\/s²",
+    "lida_em":"2025-12-28 04:44:23"
+  },
+  {
+    "id":236,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":22.22,
+    "unidade":"°C",
+    "lida_em":"2024-02-22 06:23:36"
+  },
+  {
+    "id":237,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":32.8183,
+    "unidade":"°C",
+    "lida_em":"2024-12-12 18:15:52"
+  },
+  {
+    "id":238,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":22.342,
+    "unidade":"°C",
+    "lida_em":"2024-02-04 08:37:56"
+  },
+  {
+    "id":239,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":5.2676,
+    "unidade":"m\/s²",
+    "lida_em":"2025-02-23 05:51:07"
+  },
+  {
+    "id":240,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":76.5789,
+    "unidade":"%",
+    "lida_em":"2025-08-25 18:52:28"
+  },
+  {
+    "id":241,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":19.2041,
+    "unidade":"°C",
+    "lida_em":"2024-08-12 16:15:41"
+  },
+  {
+    "id":242,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":81.184,
+    "unidade":"%",
+    "lida_em":"2025-07-22 04:28:27"
+  },
+  {
+    "id":243,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1020.4232,
+    "unidade":"hPa",
+    "lida_em":"2025-08-23 01:09:21"
+  },
+  {
+    "id":244,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":996.5833,
+    "unidade":"hPa",
+    "lida_em":"2025-11-11 14:38:20"
+  },
+  {
+    "id":245,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":93.9272,
+    "unidade":"%",
+    "lida_em":"2025-02-08 20:49:26"
+  },
+  {
+    "id":246,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":51.017,
+    "unidade":"%",
+    "lida_em":"2024-08-01 17:14:27"
+  },
+  {
+    "id":247,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":31.7015,
+    "unidade":"°C",
+    "lida_em":"2025-04-04 13:28:28"
+  },
+  {
+    "id":248,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":66.9495,
+    "unidade":"%",
+    "lida_em":"2024-11-27 19:35:45"
+  },
+  {
+    "id":249,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":0.5626,
+    "unidade":"m\/s²",
+    "lida_em":"2024-09-24 12:21:27"
+  },
+  {
+    "id":250,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":9.4297,
+    "unidade":"m\/s²",
+    "lida_em":"2024-09-04 13:38:27"
+  },
+  {
+    "id":251,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":4.8991,
+    "unidade":"m\/s²",
+    "lida_em":"2024-08-20 22:19:36"
+  },
+  {
+    "id":252,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":2.2065,
+    "unidade":"m\/s²",
+    "lida_em":"2025-02-21 19:42:34"
+  },
+  {
+    "id":253,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":2.8916,
+    "unidade":"m\/s²",
+    "lida_em":"2024-06-24 00:43:36"
+  },
+  {
+    "id":254,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1040.0279,
+    "unidade":"hPa",
+    "lida_em":"2024-04-22 02:54:41"
+  },
+  {
+    "id":255,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":10.9769,
+    "unidade":"m\/s²",
+    "lida_em":"2025-03-12 19:38:02"
+  },
+  {
+    "id":256,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":11.6134,
+    "unidade":"m\/s²",
+    "lida_em":"2025-03-08 20:34:41"
+  },
+  {
+    "id":257,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":49.1314,
+    "unidade":"%",
+    "lida_em":"2024-07-17 01:27:48"
+  },
+  {
+    "id":258,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":44.7697,
+    "unidade":"%",
+    "lida_em":"2024-03-02 09:58:46"
+  },
+  {
+    "id":259,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":10.1656,
+    "unidade":"m\/s²",
+    "lida_em":"2024-03-12 19:39:13"
+  },
+  {
+    "id":260,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":23.8652,
+    "unidade":"%",
+    "lida_em":"2024-10-19 22:55:14"
+  },
+  {
+    "id":261,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":41.2086,
+    "unidade":"°C",
+    "lida_em":"2024-05-26 03:37:04"
+  },
+  {
+    "id":262,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":55.9546,
+    "unidade":"%",
+    "lida_em":"2025-11-06 08:10:02"
+  },
+  {
+    "id":263,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1001.2232,
+    "unidade":"hPa",
+    "lida_em":"2025-12-07 00:52:45"
+  },
+  {
+    "id":264,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":21.3542,
+    "unidade":"°C",
+    "lida_em":"2024-05-27 14:17:54"
+  },
+  {
+    "id":265,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":37.4064,
+    "unidade":"°C",
+    "lida_em":"2025-08-08 21:44:39"
+  },
+  {
+    "id":266,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":10.9733,
+    "unidade":"m\/s²",
+    "lida_em":"2025-06-24 07:24:49"
+  },
+  {
+    "id":267,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":49.7474,
+    "unidade":"%",
+    "lida_em":"2024-07-04 21:27:08"
+  },
+  {
+    "id":268,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1034.286,
+    "unidade":"hPa",
+    "lida_em":"2024-10-22 16:02:57"
+  },
+  {
+    "id":269,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":6.4038,
+    "unidade":"m\/s²",
+    "lida_em":"2024-10-06 01:05:00"
+  },
+  {
+    "id":270,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":998.3093,
+    "unidade":"hPa",
+    "lida_em":"2025-02-02 07:35:35"
+  },
+  {
+    "id":271,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":5.592,
+    "unidade":"m\/s²",
+    "lida_em":"2025-09-15 13:35:11"
+  },
+  {
+    "id":272,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":9.1395,
+    "unidade":"m\/s²",
+    "lida_em":"2024-09-05 17:34:51"
+  },
+  {
+    "id":273,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":47.8029,
+    "unidade":"%",
+    "lida_em":"2024-11-17 12:13:03"
+  },
+  {
+    "id":274,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":31.8757,
+    "unidade":"°C",
+    "lida_em":"2024-06-20 20:50:53"
+  },
+  {
+    "id":275,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":21.2165,
+    "unidade":"%",
+    "lida_em":"2025-03-05 18:28:30"
+  },
+  {
+    "id":276,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":3.5423,
+    "unidade":"m\/s²",
+    "lida_em":"2024-06-01 09:16:47"
+  },
+  {
+    "id":277,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":996.1013,
+    "unidade":"hPa",
+    "lida_em":"2025-03-18 13:38:46"
+  },
+  {
+    "id":278,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":57.4476,
+    "unidade":"%",
+    "lida_em":"2025-05-23 10:46:36"
+  },
+  {
+    "id":279,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":998.0129,
+    "unidade":"hPa",
+    "lida_em":"2025-09-30 03:35:01"
+  },
+  {
+    "id":280,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":11.5981,
+    "unidade":"m\/s²",
+    "lida_em":"2025-05-13 10:03:05"
+  },
+  {
+    "id":281,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":5.5299,
+    "unidade":"m\/s²",
+    "lida_em":"2025-07-23 03:51:52"
+  },
+  {
+    "id":282,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":991.8486,
+    "unidade":"hPa",
+    "lida_em":"2025-07-13 11:37:02"
+  },
+  {
+    "id":283,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":2.2086,
+    "unidade":"m\/s²",
+    "lida_em":"2025-11-21 18:57:23"
+  },
+  {
+    "id":284,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":30.7183,
+    "unidade":"°C",
+    "lida_em":"2025-10-13 17:22:13"
+  },
+  {
+    "id":285,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":43.3556,
+    "unidade":"°C",
+    "lida_em":"2025-06-03 00:26:26"
+  },
+  {
+    "id":286,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":37.9302,
+    "unidade":"°C",
+    "lida_em":"2024-11-16 07:32:53"
+  },
+  {
+    "id":287,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":83.1909,
+    "unidade":"%",
+    "lida_em":"2024-06-28 18:13:52"
+  },
+  {
+    "id":288,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":36.2151,
+    "unidade":"°C",
+    "lida_em":"2024-01-08 02:24:33"
+  },
+  {
+    "id":289,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":57.93,
+    "unidade":"%",
+    "lida_em":"2024-10-16 20:57:54"
+  },
+  {
+    "id":290,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":33.5351,
+    "unidade":"°C",
+    "lida_em":"2025-06-01 21:12:32"
+  },
+  {
+    "id":291,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":7.9114,
+    "unidade":"m\/s²",
+    "lida_em":"2024-01-13 05:15:41"
+  },
+  {
+    "id":292,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":30.9664,
+    "unidade":"°C",
+    "lida_em":"2024-11-15 11:54:20"
+  },
+  {
+    "id":293,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":15.5018,
+    "unidade":"°C",
+    "lida_em":"2025-07-14 22:38:53"
+  },
+  {
+    "id":294,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1017.5017,
+    "unidade":"hPa",
+    "lida_em":"2024-08-10 16:15:42"
+  },
+  {
+    "id":295,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":30.0665,
+    "unidade":"°C",
+    "lida_em":"2025-06-26 01:02:09"
+  },
+  {
+    "id":296,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":9.674,
+    "unidade":"m\/s²",
+    "lida_em":"2025-12-07 15:24:17"
+  },
+  {
+    "id":297,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":28.0262,
+    "unidade":"%",
+    "lida_em":"2024-03-15 19:25:15"
+  },
+  {
+    "id":298,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":38.0727,
+    "unidade":"%",
+    "lida_em":"2025-04-26 09:33:08"
+  },
+  {
+    "id":299,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1037.065,
+    "unidade":"hPa",
+    "lida_em":"2024-07-26 15:17:39"
+  },
+  {
+    "id":300,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":0.9482,
+    "unidade":"m\/s²",
+    "lida_em":"2024-11-11 08:53:58"
+  },
+  {
+    "id":301,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":6.78,
+    "unidade":"m\/s²",
+    "lida_em":"2025-06-25 13:25:37"
+  },
+  {
+    "id":302,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":42.4981,
+    "unidade":"%",
+    "lida_em":"2025-10-05 04:11:45"
+  },
+  {
+    "id":303,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":34.6121,
+    "unidade":"°C",
+    "lida_em":"2025-10-28 14:21:52"
+  },
+  {
+    "id":304,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":17.805,
+    "unidade":"°C",
+    "lida_em":"2024-10-21 13:59:37"
+  },
+  {
+    "id":305,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":6.6324,
+    "unidade":"m\/s²",
+    "lida_em":"2024-02-13 14:03:29"
+  },
+  {
+    "id":306,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":36.0854,
+    "unidade":"°C",
+    "lida_em":"2024-03-05 05:22:51"
+  },
+  {
+    "id":307,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":10.144,
+    "unidade":"m\/s²",
+    "lida_em":"2025-05-15 21:56:32"
+  },
+  {
+    "id":308,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1019.61,
+    "unidade":"hPa",
+    "lida_em":"2025-10-28 09:32:21"
+  },
+  {
+    "id":309,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":41.8437,
+    "unidade":"°C",
+    "lida_em":"2025-12-14 22:14:21"
+  },
+  {
+    "id":310,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":21.893,
+    "unidade":"°C",
+    "lida_em":"2025-12-01 00:56:44"
+  },
+  {
+    "id":311,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":3.2531,
+    "unidade":"m\/s²",
+    "lida_em":"2025-12-18 19:34:38"
+  },
+  {
+    "id":312,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":35.5329,
+    "unidade":"°C",
+    "lida_em":"2024-08-05 18:31:54"
+  },
+  {
+    "id":313,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":20.3806,
+    "unidade":"°C",
+    "lida_em":"2025-10-22 13:07:10"
+  },
+  {
+    "id":314,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":981.0961,
+    "unidade":"hPa",
+    "lida_em":"2024-06-09 21:42:25"
+  },
+  {
+    "id":315,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":76.4191,
+    "unidade":"%",
+    "lida_em":"2025-07-07 13:54:12"
+  },
+  {
+    "id":316,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":11.1465,
+    "unidade":"m\/s²",
+    "lida_em":"2024-08-20 10:55:32"
+  },
+  {
+    "id":317,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":62.2969,
+    "unidade":"%",
+    "lida_em":"2025-03-16 03:58:39"
+  },
+  {
+    "id":318,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":8.1244,
+    "unidade":"m\/s²",
+    "lida_em":"2025-02-23 20:48:50"
+  },
+  {
+    "id":319,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1006.8692,
+    "unidade":"hPa",
+    "lida_em":"2025-07-28 13:50:58"
+  },
+  {
+    "id":320,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":79.2874,
+    "unidade":"%",
+    "lida_em":"2025-06-19 09:40:47"
+  },
+  {
+    "id":321,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":30.0238,
+    "unidade":"°C",
+    "lida_em":"2024-09-25 15:17:18"
+  },
+  {
+    "id":322,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":17.9306,
+    "unidade":"°C",
+    "lida_em":"2024-06-29 07:28:40"
+  },
+  {
+    "id":323,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":25.2178,
+    "unidade":"°C",
+    "lida_em":"2025-08-20 07:18:15"
+  },
+  {
+    "id":324,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":11.627,
+    "unidade":"m\/s²",
+    "lida_em":"2024-09-10 12:06:06"
+  },
+  {
+    "id":325,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":34.0237,
+    "unidade":"°C",
+    "lida_em":"2025-08-31 14:23:45"
+  },
+  {
+    "id":326,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":5.8872,
+    "unidade":"m\/s²",
+    "lida_em":"2024-10-03 08:48:05"
+  },
+  {
+    "id":327,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":5.1822,
+    "unidade":"m\/s²",
+    "lida_em":"2025-06-11 22:25:49"
+  },
+  {
+    "id":328,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":1.0283,
+    "unidade":"m\/s²",
+    "lida_em":"2025-04-25 11:50:09"
+  },
+  {
+    "id":329,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1035.8639,
+    "unidade":"hPa",
+    "lida_em":"2025-07-07 21:18:23"
+  },
+  {
+    "id":330,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":17.4611,
+    "unidade":"°C",
+    "lida_em":"2024-04-29 18:53:13"
+  },
+  {
+    "id":331,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":8.5401,
+    "unidade":"m\/s²",
+    "lida_em":"2025-05-07 08:46:08"
+  },
+  {
+    "id":332,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":75.4741,
+    "unidade":"%",
+    "lida_em":"2024-09-02 23:18:36"
+  },
+  {
+    "id":333,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":987.4586,
+    "unidade":"hPa",
+    "lida_em":"2024-01-05 00:50:45"
+  },
+  {
+    "id":334,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1011.1315,
+    "unidade":"hPa",
+    "lida_em":"2025-08-14 08:31:38"
+  },
+  {
+    "id":335,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":987.1562,
+    "unidade":"hPa",
+    "lida_em":"2024-03-08 19:20:18"
+  },
+  {
+    "id":336,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":52.3235,
+    "unidade":"%",
+    "lida_em":"2025-03-08 14:57:12"
+  },
+  {
+    "id":337,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":1.2395,
+    "unidade":"m\/s²",
+    "lida_em":"2024-03-10 14:36:58"
+  },
+  {
+    "id":338,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1018.7954,
+    "unidade":"hPa",
+    "lida_em":"2025-04-08 15:28:48"
+  },
+  {
+    "id":339,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1040.4603,
+    "unidade":"hPa",
+    "lida_em":"2024-01-10 14:02:44"
+  },
+  {
+    "id":340,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1008.9667,
+    "unidade":"hPa",
+    "lida_em":"2025-08-28 04:45:53"
+  },
+  {
+    "id":341,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":36.7453,
+    "unidade":"°C",
+    "lida_em":"2025-03-10 14:31:01"
+  },
+  {
+    "id":342,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":62.897,
+    "unidade":"%",
+    "lida_em":"2024-05-11 17:15:17"
+  },
+  {
+    "id":343,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":2.034,
+    "unidade":"m\/s²",
+    "lida_em":"2024-07-27 21:00:46"
+  },
+  {
+    "id":344,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":998.7885,
+    "unidade":"hPa",
+    "lida_em":"2024-04-23 08:25:20"
+  },
+  {
+    "id":345,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":20.0162,
+    "unidade":"°C",
+    "lida_em":"2024-08-02 08:18:07"
+  },
+  {
+    "id":346,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":3.597,
+    "unidade":"m\/s²",
+    "lida_em":"2025-08-30 21:57:48"
+  },
+  {
+    "id":347,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":25.8337,
+    "unidade":"°C",
+    "lida_em":"2024-07-10 12:46:19"
+  },
+  {
+    "id":348,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":7.1257,
+    "unidade":"m\/s²",
+    "lida_em":"2024-05-31 21:16:59"
+  },
+  {
+    "id":349,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":1.2837,
+    "unidade":"m\/s²",
+    "lida_em":"2024-08-24 15:14:12"
+  },
+  {
+    "id":350,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":43.4647,
+    "unidade":"°C",
+    "lida_em":"2024-09-15 00:58:39"
+  },
+  {
+    "id":351,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":9.6489,
+    "unidade":"m\/s²",
+    "lida_em":"2024-09-12 23:06:10"
+  },
+  {
+    "id":352,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":4.0168,
+    "unidade":"m\/s²",
+    "lida_em":"2025-09-25 09:33:52"
+  },
+  {
+    "id":353,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":42.5326,
+    "unidade":"%",
+    "lida_em":"2025-04-13 12:40:22"
+  },
+  {
+    "id":354,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":55.9257,
+    "unidade":"%",
+    "lida_em":"2024-05-17 23:23:55"
+  },
+  {
+    "id":355,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":11.6247,
+    "unidade":"m\/s²",
+    "lida_em":"2024-08-14 08:59:14"
+  },
+  {
+    "id":356,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":11.6132,
+    "unidade":"m\/s²",
+    "lida_em":"2025-08-30 09:03:31"
+  },
+  {
+    "id":357,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":44.4415,
+    "unidade":"%",
+    "lida_em":"2024-08-05 17:10:24"
+  },
+  {
+    "id":358,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":4.3802,
+    "unidade":"m\/s²",
+    "lida_em":"2025-12-24 22:59:27"
+  },
+  {
+    "id":359,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":64.417,
+    "unidade":"%",
+    "lida_em":"2025-02-27 19:15:48"
+  },
+  {
+    "id":360,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":71.1284,
+    "unidade":"%",
+    "lida_em":"2025-03-03 06:35:29"
+  },
+  {
+    "id":361,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":43.5901,
+    "unidade":"°C",
+    "lida_em":"2024-12-24 13:15:42"
+  },
+  {
+    "id":362,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":52.8841,
+    "unidade":"%",
+    "lida_em":"2024-08-14 06:48:26"
+  },
+  {
+    "id":363,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":39.569,
+    "unidade":"°C",
+    "lida_em":"2025-09-10 00:07:06"
+  },
+  {
+    "id":364,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":8.0757,
+    "unidade":"m\/s²",
+    "lida_em":"2024-04-18 02:29:12"
+  },
+  {
+    "id":365,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":996.9415,
+    "unidade":"hPa",
+    "lida_em":"2025-05-26 14:22:03"
+  },
+  {
+    "id":366,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":73.6427,
+    "unidade":"%",
+    "lida_em":"2025-09-04 21:27:25"
+  },
+  {
+    "id":367,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":0.8876,
+    "unidade":"m\/s²",
+    "lida_em":"2025-04-09 10:17:41"
+  },
+  {
+    "id":368,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":6.9869,
+    "unidade":"m\/s²",
+    "lida_em":"2025-02-19 01:19:49"
+  },
+  {
+    "id":369,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":6.5237,
+    "unidade":"m\/s²",
+    "lida_em":"2025-09-06 04:06:22"
+  },
+  {
+    "id":370,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1029.1144,
+    "unidade":"hPa",
+    "lida_em":"2025-09-22 22:18:47"
+  },
+  {
+    "id":371,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":18.2811,
+    "unidade":"°C",
+    "lida_em":"2024-07-11 19:21:38"
+  },
+  {
+    "id":372,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":991.6437,
+    "unidade":"hPa",
+    "lida_em":"2025-04-20 21:08:38"
+  },
+  {
+    "id":373,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":31.8966,
+    "unidade":"°C",
+    "lida_em":"2025-05-16 00:15:11"
+  },
+  {
+    "id":374,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":11.6017,
+    "unidade":"m\/s²",
+    "lida_em":"2024-09-14 13:24:37"
+  },
+  {
+    "id":375,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":1.2713,
+    "unidade":"m\/s²",
+    "lida_em":"2024-03-17 14:09:34"
+  },
+  {
+    "id":376,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":995.5401,
+    "unidade":"hPa",
+    "lida_em":"2025-08-03 02:20:58"
+  },
+  {
+    "id":377,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":53.4334,
+    "unidade":"%",
+    "lida_em":"2024-10-30 19:16:09"
+  },
+  {
+    "id":378,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":9.2681,
+    "unidade":"m\/s²",
+    "lida_em":"2025-04-02 04:06:43"
+  },
+  {
+    "id":379,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":45.8726,
+    "unidade":"%",
+    "lida_em":"2024-01-20 01:52:51"
+  },
+  {
+    "id":380,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":1.2546,
+    "unidade":"m\/s²",
+    "lida_em":"2024-11-19 02:20:38"
+  },
+  {
+    "id":381,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":18.4821,
+    "unidade":"°C",
+    "lida_em":"2025-07-21 02:59:45"
+  },
+  {
+    "id":382,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":46.1246,
+    "unidade":"%",
+    "lida_em":"2024-09-23 11:13:35"
+  },
+  {
+    "id":383,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":9.4112,
+    "unidade":"m\/s²",
+    "lida_em":"2025-02-08 18:17:04"
+  },
+  {
+    "id":384,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":4.1796,
+    "unidade":"m\/s²",
+    "lida_em":"2024-03-16 19:49:30"
+  },
+  {
+    "id":385,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":8.6639,
+    "unidade":"m\/s²",
+    "lida_em":"2024-12-17 10:13:37"
+  },
+  {
+    "id":386,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":984.7022,
+    "unidade":"hPa",
+    "lida_em":"2024-02-04 16:57:08"
+  },
+  {
+    "id":387,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":15.6776,
+    "unidade":"°C",
+    "lida_em":"2024-09-23 11:26:11"
+  },
+  {
+    "id":388,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":35.3142,
+    "unidade":"°C",
+    "lida_em":"2024-05-07 15:46:56"
+  },
+  {
+    "id":389,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":58.6995,
+    "unidade":"%",
+    "lida_em":"2025-03-04 16:21:12"
+  },
+  {
+    "id":390,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":44.8242,
+    "unidade":"%",
+    "lida_em":"2024-11-27 04:06:04"
+  },
+  {
+    "id":391,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":2.7823,
+    "unidade":"m\/s²",
+    "lida_em":"2024-11-10 14:37:53"
+  },
+  {
+    "id":392,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":33.979,
+    "unidade":"%",
+    "lida_em":"2025-05-25 13:06:27"
+  },
+  {
+    "id":393,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":4.747,
+    "unidade":"m\/s²",
+    "lida_em":"2025-07-26 17:54:55"
+  },
+  {
+    "id":394,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":53.7181,
+    "unidade":"%",
+    "lida_em":"2024-11-29 15:26:43"
+  },
+  {
+    "id":395,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":0.0534,
+    "unidade":"m\/s²",
+    "lida_em":"2024-06-15 20:05:22"
+  },
+  {
+    "id":396,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":40.8759,
+    "unidade":"%",
+    "lida_em":"2025-06-30 15:01:56"
+  },
+  {
+    "id":397,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":32.3204,
+    "unidade":"°C",
+    "lida_em":"2025-09-12 23:48:14"
+  },
+  {
+    "id":398,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":47.4345,
+    "unidade":"%",
+    "lida_em":"2024-06-02 01:43:50"
+  },
+  {
+    "id":399,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":1.3675,
+    "unidade":"m\/s²",
+    "lida_em":"2025-06-04 22:46:50"
+  },
+  {
+    "id":400,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":6.3326,
+    "unidade":"m\/s²",
+    "lida_em":"2025-05-11 09:50:51"
+  },
+  {
+    "id":401,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1021.788,
+    "unidade":"hPa",
+    "lida_em":"2025-04-19 19:36:53"
+  },
+  {
+    "id":402,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":7.0441,
+    "unidade":"m\/s²",
+    "lida_em":"2024-09-27 05:47:07"
+  },
+  {
+    "id":403,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1039.1862,
+    "unidade":"hPa",
+    "lida_em":"2025-04-24 12:28:28"
+  },
+  {
+    "id":404,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":81.0304,
+    "unidade":"%",
+    "lida_em":"2025-07-02 08:34:36"
+  },
+  {
+    "id":405,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1044.3078,
+    "unidade":"hPa",
+    "lida_em":"2025-04-03 09:32:08"
+  },
+  {
+    "id":406,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":35.1633,
+    "unidade":"°C",
+    "lida_em":"2024-08-31 06:12:19"
+  },
+  {
+    "id":407,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":22.1572,
+    "unidade":"°C",
+    "lida_em":"2024-03-31 20:05:08"
+  },
+  {
+    "id":408,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":47.998,
+    "unidade":"%",
+    "lida_em":"2024-04-19 19:06:51"
+  },
+  {
+    "id":409,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":5.0189,
+    "unidade":"m\/s²",
+    "lida_em":"2024-04-17 02:01:57"
+  },
+  {
+    "id":410,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":5.0765,
+    "unidade":"m\/s²",
+    "lida_em":"2025-01-13 00:11:25"
+  },
+  {
+    "id":411,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":61.6184,
+    "unidade":"%",
+    "lida_em":"2025-01-15 07:35:20"
+  },
+  {
+    "id":412,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":989.8208,
+    "unidade":"hPa",
+    "lida_em":"2024-09-01 08:11:47"
+  },
+  {
+    "id":413,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":7.4329,
+    "unidade":"m\/s²",
+    "lida_em":"2025-11-03 06:30:13"
+  },
+  {
+    "id":414,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1046.6289,
+    "unidade":"hPa",
+    "lida_em":"2025-01-11 09:45:54"
+  },
+  {
+    "id":415,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":34.6346,
+    "unidade":"%",
+    "lida_em":"2024-10-25 05:14:17"
+  },
+  {
+    "id":416,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":4.9096,
+    "unidade":"m\/s²",
+    "lida_em":"2025-01-16 22:26:05"
+  },
+  {
+    "id":417,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":8.5217,
+    "unidade":"m\/s²",
+    "lida_em":"2024-12-10 17:59:46"
+  },
+  {
+    "id":418,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":2.007,
+    "unidade":"m\/s²",
+    "lida_em":"2025-03-15 03:46:44"
+  },
+  {
+    "id":419,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":38.8764,
+    "unidade":"°C",
+    "lida_em":"2024-06-20 06:58:04"
+  },
+  {
+    "id":420,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":982.2887,
+    "unidade":"hPa",
+    "lida_em":"2024-06-23 15:23:06"
+  },
+  {
+    "id":421,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":991.7746,
+    "unidade":"hPa",
+    "lida_em":"2024-12-21 05:05:18"
+  },
+  {
+    "id":422,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":6.5967,
+    "unidade":"m\/s²",
+    "lida_em":"2024-03-28 22:24:21"
+  },
+  {
+    "id":423,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":23.0367,
+    "unidade":"°C",
+    "lida_em":"2025-02-25 20:13:58"
+  },
+  {
+    "id":424,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1017.943,
+    "unidade":"hPa",
+    "lida_em":"2025-08-10 19:31:05"
+  },
+  {
+    "id":425,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":37.8001,
+    "unidade":"°C",
+    "lida_em":"2024-12-08 19:40:09"
+  },
+  {
+    "id":426,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":94.2332,
+    "unidade":"%",
+    "lida_em":"2024-03-20 13:10:50"
+  },
+  {
+    "id":427,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":42.3282,
+    "unidade":"%",
+    "lida_em":"2024-01-26 00:49:05"
+  },
+  {
+    "id":428,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":3.1538,
+    "unidade":"m\/s²",
+    "lida_em":"2025-10-31 16:33:57"
+  },
+  {
+    "id":429,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":28.1721,
+    "unidade":"°C",
+    "lida_em":"2024-04-01 04:14:02"
+  },
+  {
+    "id":430,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":35.7409,
+    "unidade":"%",
+    "lida_em":"2025-07-26 22:06:09"
+  },
+  {
+    "id":431,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1040.2734,
+    "unidade":"hPa",
+    "lida_em":"2025-04-19 00:06:16"
+  },
+  {
+    "id":432,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":1.9918,
+    "unidade":"m\/s²",
+    "lida_em":"2024-04-18 03:31:40"
+  },
+  {
+    "id":433,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":81.0147,
+    "unidade":"%",
+    "lida_em":"2025-09-17 14:29:56"
+  },
+  {
+    "id":434,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":32.1022,
+    "unidade":"°C",
+    "lida_em":"2025-02-17 10:25:59"
+  },
+  {
+    "id":435,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1021.78,
+    "unidade":"hPa",
+    "lida_em":"2024-05-10 18:46:53"
+  },
+  {
+    "id":436,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1048.53,
+    "unidade":"hPa",
+    "lida_em":"2024-08-15 07:06:22"
+  },
+  {
+    "id":437,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1020.0915,
+    "unidade":"hPa",
+    "lida_em":"2025-10-28 10:35:35"
+  },
+  {
+    "id":438,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":19.0677,
+    "unidade":"°C",
+    "lida_em":"2025-08-05 14:46:05"
+  },
+  {
+    "id":439,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":11.0252,
+    "unidade":"m\/s²",
+    "lida_em":"2024-08-03 09:41:07"
+  },
+  {
+    "id":440,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":72.607,
+    "unidade":"%",
+    "lida_em":"2024-04-13 01:32:12"
+  },
+  {
+    "id":441,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":30.9683,
+    "unidade":"%",
+    "lida_em":"2024-09-07 04:19:04"
+  },
+  {
+    "id":442,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":77.1105,
+    "unidade":"%",
+    "lida_em":"2025-06-09 05:55:32"
+  },
+  {
+    "id":443,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":5.8735,
+    "unidade":"m\/s²",
+    "lida_em":"2025-03-24 11:59:31"
+  },
+  {
+    "id":444,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1023.9469,
+    "unidade":"hPa",
+    "lida_em":"2024-10-18 09:43:08"
+  },
+  {
+    "id":445,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":0.9062,
+    "unidade":"m\/s²",
+    "lida_em":"2025-09-09 04:23:31"
+  },
+  {
+    "id":446,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":27.0855,
+    "unidade":"°C",
+    "lida_em":"2025-08-05 09:19:46"
+  },
+  {
+    "id":447,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1028.6293,
+    "unidade":"hPa",
+    "lida_em":"2025-11-12 10:22:51"
+  },
+  {
+    "id":448,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1011.8287,
+    "unidade":"hPa",
+    "lida_em":"2025-01-14 01:48:30"
+  },
+  {
+    "id":449,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1020.7369,
+    "unidade":"hPa",
+    "lida_em":"2025-11-05 21:36:52"
+  },
+  {
+    "id":450,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":36.928,
+    "unidade":"°C",
+    "lida_em":"2024-12-22 02:06:48"
+  },
+  {
+    "id":451,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1039.5074,
+    "unidade":"hPa",
+    "lida_em":"2025-09-10 00:30:41"
+  },
+  {
+    "id":452,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":2.614,
+    "unidade":"m\/s²",
+    "lida_em":"2024-11-29 17:07:40"
+  },
+  {
+    "id":453,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":57.1036,
+    "unidade":"%",
+    "lida_em":"2024-09-07 18:38:33"
+  },
+  {
+    "id":454,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1003.6429,
+    "unidade":"hPa",
+    "lida_em":"2025-03-24 21:27:50"
+  },
+  {
+    "id":455,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":62.4607,
+    "unidade":"%",
+    "lida_em":"2025-01-11 23:21:15"
+  },
+  {
+    "id":456,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1042.5908,
+    "unidade":"hPa",
+    "lida_em":"2025-08-15 01:26:41"
+  },
+  {
+    "id":457,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":16.3783,
+    "unidade":"°C",
+    "lida_em":"2025-05-01 08:49:56"
+  },
+  {
+    "id":458,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":0.1954,
+    "unidade":"m\/s²",
+    "lida_em":"2025-12-22 21:53:04"
+  },
+  {
+    "id":459,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":53.0964,
+    "unidade":"%",
+    "lida_em":"2024-01-01 12:36:00"
+  },
+  {
+    "id":460,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":2.4278,
+    "unidade":"m\/s²",
+    "lida_em":"2025-06-18 20:16:58"
+  },
+  {
+    "id":461,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":86.1611,
+    "unidade":"%",
+    "lida_em":"2024-08-22 11:10:51"
+  },
+  {
+    "id":462,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":85.5818,
+    "unidade":"%",
+    "lida_em":"2025-11-11 20:54:57"
+  },
+  {
+    "id":463,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":986.5338,
+    "unidade":"hPa",
+    "lida_em":"2024-10-06 23:00:09"
+  },
+  {
+    "id":464,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":985.7694,
+    "unidade":"hPa",
+    "lida_em":"2025-05-31 03:20:31"
+  },
+  {
+    "id":465,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":23.884,
+    "unidade":"%",
+    "lida_em":"2025-04-30 22:06:32"
+  },
+  {
+    "id":466,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1030.8192,
+    "unidade":"hPa",
+    "lida_em":"2025-08-09 14:32:52"
+  },
+  {
+    "id":467,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":52.1923,
+    "unidade":"%",
+    "lida_em":"2024-03-11 20:04:33"
+  },
+  {
+    "id":468,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":15.0326,
+    "unidade":"°C",
+    "lida_em":"2025-01-05 08:19:16"
+  },
+  {
+    "id":469,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":18.981,
+    "unidade":"°C",
+    "lida_em":"2024-06-24 16:30:11"
+  },
+  {
+    "id":470,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":0.1114,
+    "unidade":"m\/s²",
+    "lida_em":"2025-06-24 06:52:11"
+  },
+  {
+    "id":471,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1037.1976,
+    "unidade":"hPa",
+    "lida_em":"2025-10-30 05:54:19"
+  },
+  {
+    "id":472,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":8.3284,
+    "unidade":"m\/s²",
+    "lida_em":"2025-01-06 00:58:40"
+  },
+  {
+    "id":473,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":21.8684,
+    "unidade":"°C",
+    "lida_em":"2024-03-10 09:15:07"
+  },
+  {
+    "id":474,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":18.096,
+    "unidade":"°C",
+    "lida_em":"2024-10-12 11:50:47"
+  },
+  {
+    "id":475,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":989.5991,
+    "unidade":"hPa",
+    "lida_em":"2025-08-23 18:20:54"
+  },
+  {
+    "id":476,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":68.1182,
+    "unidade":"%",
+    "lida_em":"2025-06-09 22:45:00"
+  },
+  {
+    "id":477,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":25.1309,
+    "unidade":"%",
+    "lida_em":"2025-03-13 12:30:33"
+  },
+  {
+    "id":478,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":33.3096,
+    "unidade":"°C",
+    "lida_em":"2024-05-07 11:21:15"
+  },
+  {
+    "id":479,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":4.2143,
+    "unidade":"m\/s²",
+    "lida_em":"2024-06-14 11:38:29"
+  },
+  {
+    "id":480,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":88.9921,
+    "unidade":"%",
+    "lida_em":"2025-04-23 12:29:21"
+  },
+  {
+    "id":481,
+    "sensor_id":"SENS-D2",
+    "tipo":"vibracao",
+    "valor":10.3196,
+    "unidade":"m\/s²",
+    "lida_em":"2024-03-08 07:58:55"
+  },
+  {
+    "id":482,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":19.2004,
+    "unidade":"°C",
+    "lida_em":"2024-04-05 15:49:01"
+  },
+  {
+    "id":483,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":4.2184,
+    "unidade":"m\/s²",
+    "lida_em":"2024-11-29 12:23:10"
+  },
+  {
+    "id":484,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1035.3754,
+    "unidade":"hPa",
+    "lida_em":"2024-07-11 11:04:22"
+  },
+  {
+    "id":485,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1025.1234,
+    "unidade":"hPa",
+    "lida_em":"2024-07-11 18:10:07"
+  },
+  {
+    "id":486,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":1034.5279,
+    "unidade":"hPa",
+    "lida_em":"2025-06-20 07:24:25"
+  },
+  {
+    "id":487,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":40.4368,
+    "unidade":"°C",
+    "lida_em":"2025-05-26 09:33:56"
+  },
+  {
+    "id":488,
+    "sensor_id":"SENS-C1",
+    "tipo":"pressao",
+    "valor":994.3812,
+    "unidade":"hPa",
+    "lida_em":"2025-04-16 09:56:12"
+  },
+  {
+    "id":489,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":76.0883,
+    "unidade":"%",
+    "lida_em":"2024-08-17 13:18:11"
+  },
+  {
+    "id":490,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":38.514,
+    "unidade":"°C",
+    "lida_em":"2025-09-08 13:05:41"
+  },
+  {
+    "id":491,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":57.1166,
+    "unidade":"%",
+    "lida_em":"2024-03-28 13:41:39"
+  },
+  {
+    "id":492,
+    "sensor_id":"SENS-B2",
+    "tipo":"umidade",
+    "valor":57.4687,
+    "unidade":"%",
+    "lida_em":"2025-04-06 07:39:12"
+  },
+  {
+    "id":493,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":30.8486,
+    "unidade":"°C",
+    "lida_em":"2024-01-10 08:56:43"
+  },
+  {
+    "id":494,
+    "sensor_id":"SENS-C2",
+    "tipo":"pressao",
+    "valor":1045.3747,
+    "unidade":"hPa",
+    "lida_em":"2024-04-12 12:20:21"
+  },
+  {
+    "id":495,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":10.3298,
+    "unidade":"m\/s²",
+    "lida_em":"2025-03-17 11:22:42"
+  },
+  {
+    "id":496,
+    "sensor_id":"SENS-D1",
+    "tipo":"vibracao",
+    "valor":4.3849,
+    "unidade":"m\/s²",
+    "lida_em":"2025-06-14 10:57:45"
+  },
+  {
+    "id":497,
+    "sensor_id":"SENS-B1",
+    "tipo":"umidade",
+    "valor":77.2044,
+    "unidade":"%",
+    "lida_em":"2025-08-21 08:40:57"
+  },
+  {
+    "id":498,
+    "sensor_id":"SENS-A2",
+    "tipo":"temperatura",
+    "valor":15.5007,
+    "unidade":"°C",
+    "lida_em":"2024-02-22 10:53:54"
+  },
+  {
+    "id":499,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":22.8656,
+    "unidade":"°C",
+    "lida_em":"2024-01-31 22:25:35"
+  },
+  {
+    "id":500,
+    "sensor_id":"SENS-A1",
+    "tipo":"temperatura",
+    "valor":43.4604,
+    "unidade":"°C",
+    "lida_em":"2024-11-05 02:47:31"
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "table": "clientes",
+    "total_records": 50,
+    "columns": [
+      {
+        "column_name": "id",
+        "data_type": "integer"
+      },
+      {
+        "column_name": "nome",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "cpf",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "email",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "cidade",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "estado",
+        "data_type": "character"
+      },
+      {
+        "column_name": "data_nasc",
+        "data_type": "date"
+      },
+      {
+        "column_name": "criado_em",
+        "data_type": "timestamp without time zone"
+      }
+    ]
+  },
+  {
+    "table": "leituras_iot",
+    "total_records": 500,
+    "columns": [
+      {
+        "column_name": "id",
+        "data_type": "integer"
+      },
+      {
+        "column_name": "sensor_id",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "tipo",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "valor",
+        "data_type": "numeric"
+      },
+      {
+        "column_name": "unidade",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "lida_em",
+        "data_type": "timestamp without time zone"
+      }
+    ]
+  },
+  {
+    "table": "transacoes",
+    "total_records": 200,
+    "columns": [
+      {
+        "column_name": "id",
+        "data_type": "integer"
+      },
+      {
+        "column_name": "cliente_id",
+        "data_type": "integer"
+      },
+      {
+        "column_name": "valor",
+        "data_type": "numeric"
+      },
+      {
+        "column_name": "categoria",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "status",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "descricao",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "realizada_em",
+        "data_type": "timestamp without time zone"
+      }
+    ]
+  }
+]

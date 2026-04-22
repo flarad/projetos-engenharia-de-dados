@@ -1,0 +1,75 @@
+# Cloud Function Configuration - Vendas Database
+# Arquivo de configuração para deploy da função de extração de vendas
+
+# Informações da função
+function:
+  name: extract-vendas-to-gcs
+  description: "Extrai dados do PostgreSQL (Vendas) e salva no Google Cloud Storage"
+  runtime: python311
+  entry_point: extract_vendas_to_gcs
+  
+# Trigger configuration
+trigger:
+  type: http
+  # Alternativa: usar Cloud Scheduler para execução agendada
+  # type: pubsub
+  # topic: projects/PROJECT_ID/topics/extract-vendas-trigger
+
+# Recursos
+resources:
+  memory: 512MB
+  timeout: 540s  # 9 minutos
+  max_instances: 10
+  min_instances: 0
+
+# Variáveis de ambiente (configurar no deploy)
+environment_variables:
+  # GCP
+  GCP_PROJECT_ID: "seu-projeto-gcp"
+  GCS_BUCKET_NAME: "seu-bucket-bronze"
+  GCS_BASE_PATH: "bronze/vendas"
+  
+  # PostgreSQL - Vendas
+  POSTGRES_HOST: "seu-host-postgres"
+  POSTGRES_PORT: "5433"
+  POSTGRES_DB: "vendas_db"
+  POSTGRES_USER: "postgres"
+  # POSTGRES_PASSWORD: configurar via Secret Manager
+  
+  # Configurações de extração
+  EXTRACT_FORMATS: "csv,json"
+
+# Secrets (usar Google Secret Manager)
+secrets:
+  - key: POSTGRES_PASSWORD
+    secret: postgres-vendas-password
+    version: latest
+
+# Service Account
+service_account:
+  # Usar service account com permissões:
+  # - Cloud Storage Admin (para bucket)
+  # - Secret Manager Secret Accessor (para secrets)
+  email: "cloud-function-sa@PROJECT_ID.iam.gserviceaccount.com"
+
+# Rede (se PostgreSQL estiver em VPC)
+vpc_connector:
+  # name: projects/PROJECT_ID/locations/REGION/connectors/vpc-connector
+  egress_settings: PRIVATE_RANGES_ONLY
+
+# Labels
+labels:
+  environment: production
+  team: data-engineering
+  component: data-extraction
+  source: postgresql-vendas
+  destination: gcs
+  database: vendas
+
+# Configurações de retry (para triggers Pub/Sub)
+retry_policy:
+  max_retry_duration: 600s
+  min_backoff_duration: 10s
+  max_backoff_duration: 300s
+
+# Made with Bob

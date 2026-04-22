@@ -1,0 +1,62 @@
+{
+  "table_name": "clientes",
+  "source": {
+    "database": "dados_sinteticos",
+    "schema": "public"
+  },
+  "bronze": {
+    "layer": "bronze",
+    "ingestion_mode": "full_extract",
+    "run_id": "20260422T204924Z",
+    "extracted_at_utc": "2026-04-22T20:49:24.742665+00:00"
+  },
+  "statistics": {
+    "table": "clientes",
+    "total_records": 50,
+    "columns": [
+      {
+        "column_name": "id",
+        "data_type": "integer"
+      },
+      {
+        "column_name": "nome",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "cpf",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "email",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "cidade",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "estado",
+        "data_type": "character"
+      },
+      {
+        "column_name": "data_nasc",
+        "data_type": "date"
+      },
+      {
+        "column_name": "criado_em",
+        "data_type": "timestamp without time zone"
+      }
+    ]
+  },
+  "export": {
+    "formats": [
+      "csv",
+      "json"
+    ],
+    "files": [
+      "extracted_data\\20260422T204924Z\\clientes\\clientes.csv",
+      "extracted_data\\20260422T204924Z\\clientes\\clientes.json"
+    ],
+    "record_count": 50
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "table_name": "transacoes",
+  "source": {
+    "database": "dados_sinteticos",
+    "schema": "public"
+  },
+  "bronze": {
+    "layer": "bronze",
+    "ingestion_mode": "full_extract",
+    "run_id": "20260422T204924Z",
+    "extracted_at_utc": "2026-04-22T20:49:24.742665+00:00"
+  },
+  "statistics": {
+    "table": "transacoes",
+    "total_records": 200,
+    "columns": [
+      {
+        "column_name": "id",
+        "data_type": "integer"
+      },
+      {
+        "column_name": "cliente_id",
+        "data_type": "integer"
+      },
+      {
+        "column_name": "valor",
+        "data_type": "numeric"
+      },
+      {
+        "column_name": "categoria",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "status",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "descricao",
+        "data_type": "character varying"
+      },
+      {
+        "column_name": "realizada_em",
+        "data_type": "timestamp without time zone"
+      }
+    ]
+  },
+  "export": {
+    "formats": [
+      "csv",
+      "json"
+    ],
+    "files": [
+      "extracted_data\\20260422T204924Z\\transacoes\\transacoes.csv",
+      "extracted_data\\20260422T204924Z\\transacoes\\transacoes.json"
+    ],
+    "record_count": 200
+  }
+}
