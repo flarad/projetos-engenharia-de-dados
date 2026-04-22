@@ -18,8 +18,57 @@ services:
       interval: 5s
       timeout: 5s
       retries: 5
+    networks:
+      - data-network
+
+  postgres-vendas:
+    image: postgres:15-alpine
+    container_name: postgres-vendas
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: vendas_db
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_vendas_data:/var/lib/postgresql/data
+      - ./gcp/insert-sql-vendas:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - data-network
+
+  mysql-crm:
+    image: mysql:8.0
+    container_name: mysql-crm
+    environment:
+      MYSQL_ROOT_PASSWORD: mysql
+      MYSQL_DATABASE: crm_db
+      MYSQL_USER: mysql
+      MYSQL_PASSWORD: mysql
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_crm_data:/var/lib/mysql
+      - ./gcp/insert-sql-mysql:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-pmysql"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - data-network
 
 volumes:
   postgres_data:
+  postgres_vendas_data:
+  mysql_crm_data:
+
+networks:
+  data-network:
+    driver: bridge
 
 # Made with Bob

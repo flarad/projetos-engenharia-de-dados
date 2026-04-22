@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Arquitetura do Projeto - Pipeline de Dados GCP</title>
+  <title>Pipeline de Dados GCP - Arquitetura Medalhão</title>
   <style>
     :root {
       --bg: #0b1020;
@@ -231,25 +231,31 @@
       <div>
         <span class="tag">Google Cloud Platform</span>
         <span class="tag">Arquitetura Medalhão</span>
-        <span class="tag">Explicado para leigos</span>
-        <h1>Arquitetura do Projeto: Pipeline de Dados GCP</h1>
+        <span class="tag">Infrastructure as Code</span>
+        <span class="tag">Terraform</span>
+        <h1>Pipeline de Dados GCP - Arquitetura Medalhão</h1>
         <p>
-          Este projeto foi pensado para receber dados de várias fontes, organizar essas informações em etapas,
-          melhorar a qualidade dos dados e entregar resultados prontos para análise de negócio.
+          Pipeline de dados empresarial no Google Cloud Platform utilizando arquitetura medalhão (Bronze, Silver, Gold)
+          para processamento e análise de dados em larga escala.
         </p>
         <p>
-          Em termos simples: ele funciona como uma <strong>linha de produção de dados</strong>.
-          Os dados chegam “bagunçados”, passam por limpeza e organização, e no final viram informação útil para relatórios e decisões.
+          <strong>IMPORTANTE:</strong> Toda a infraestrutura GCP é gerenciada como código usando Terraform.
+          O foco é <strong>CONSTRUIR O CÓDIGO TERRAFORM</strong>, não fazer deploy em produção.
+        </p>
+        <p>
+          Em termos simples: funciona como uma <strong>linha de produção de dados</strong>.
+          Os dados chegam "bagunçados", passam por limpeza e organização, e no final viram informação útil para relatórios e decisões.
         </p>
       </div>
       <div class="card">
-        <h3>Resumo em linguagem simples</h3>
+        <h3>Resumo Executivo</h3>
         <ul>
-          <li><strong>Entradas:</strong> APIs, BI Publisher e BCC.</li>
-          <li><strong>Armazenamento inicial:</strong> dados brutos são guardados sem mudanças.</li>
-          <li><strong>Tratamento:</strong> os dados são limpos, validados e padronizados.</li>
-          <li><strong>Resultado final:</strong> indicadores e tabelas prontas para Power BI.</li>
-          <li><strong>Infraestrutura:</strong> tudo é descrito em código com Terraform.</li>
+          <li><strong>Fontes:</strong> API REST/SOAP, BI Publisher e BCC (Business Content Catalog).</li>
+          <li><strong>Bronze Layer:</strong> dados brutos preservados sem transformação.</li>
+          <li><strong>Silver Layer:</strong> dados limpos, validados e padronizados.</li>
+          <li><strong>Gold Layer:</strong> métricas, KPIs e dados agregados para negócio.</li>
+          <li><strong>Infraestrutura:</strong> 100% gerenciada como código com Terraform.</li>
+          <li><strong>Visualização:</strong> Power BI conectado ao BigQuery Gold Layer.</li>
         </ul>
       </div>
     </div>
@@ -273,56 +279,77 @@
 
       <div class="flow">
         <div class="flow-step accent">
-          <h3>Fontes de dados</h3>
+          <h3>Fontes de dados (Ingestão)</h3>
           <p>
             O projeto coleta informações vindas de <strong>API REST/SOAP</strong>,
-            <strong>BI Publisher</strong> e <strong>BCC</strong>.
-            Pense nisso como diferentes fornecedores entregando pacotes de informação.
+            <strong>BI Publisher</strong> e <strong>BCC (Business Content Catalog)</strong>.
+            Cloud Functions são usadas para extração automatizada dessas fontes.
           </p>
         </div>
 
         <div class="flow-step bronze">
-          <h3>Bronze Layer — Dados brutos</h3>
+          <h3>Bronze Layer — Dados brutos (Raw Data)</h3>
           <p>
-            Aqui os dados são guardados quase do jeito que chegaram.
-            O objetivo é preservar a origem, manter histórico e permitir auditoria.
+            Dados brutos sem transformação, preservando a origem completa.
+            Particionado por data de ingestão com schema flexível (JSON, STRUCT).
+            Inclui auditoria completa: timestamp, source e metadata.
           </p>
           <p>
-            No BigQuery, isso aparece em datasets como <code>bronze_data</code> e tabelas como
-            <code>bronze_orders_raw</code>.
+            <strong>BigQuery:</strong> Dataset <code>bronze_data</code> com tabelas como
+            <code>bronze_customers_raw</code>, <code>bronze_products_raw</code>,
+            <code>bronze_orders_raw</code>, <code>bronze_reviews_raw</code>.
           </p>
         </div>
 
         <div class="flow-step accent">
-          <h3>Processamento</h3>
+          <h3>Processamento (Transformação)</h3>
           <p>
-            Nesta fase entram ferramentas como <strong>Dataproc (PySpark)</strong>,
-            <strong>Dataform (SQL)</strong> e <strong>Cloud Functions</strong>.
-            Elas limpam, validam, juntam e enriquecem os dados.
+            <strong>Dataproc (PySpark):</strong> Limpeza, deduplicação e normalização de dados.<br>
+            <strong>Dataform (SQL):</strong> Transformações, agregações e joins.<br>
+            <strong>Cloud Functions (Python):</strong> Validações, enriquecimento e qualidade de dados.
           </p>
         </div>
 
         <div class="flow-step silver">
-          <h3>Silver Layer — Dados limpos</h3>
+          <h3>Silver Layer — Dados limpos (Cleaned Data)</h3>
           <p>
-            Nesta camada, os dados já foram corrigidos e organizados.
-            Registros duplicados podem ser removidos, tipos são padronizados e a qualidade é verificada.
+            Dados limpos e validados com schema definido e tipado.
+            Deduplicação aplicada e qualidade de dados garantida.
+            Inclui score de qualidade e metadados de processamento.
+          </p>
+          <p>
+            <strong>BigQuery:</strong> Dataset <code>silver_data</code> com tabelas como
+            <code>silver_customers</code>, <code>silver_products</code>,
+            <code>silver_orders</code>, <code>silver_reviews</code>.
           </p>
         </div>
 
         <div class="flow-step gold">
-          <h3>Gold Layer — Dados para negócio</h3>
+          <h3>Gold Layer — Dados para negócio (Business Data)</h3>
           <p>
-            É a camada final, usada para relatórios, métricas e indicadores.
-            Aqui ficam informações como faturamento, segmentos de clientes e desempenho de produtos.
+            Dados agregados para negócio com métricas e KPIs calculados.
+            Dimensões e fatos organizados em Star Schema, otimizado para consultas analíticas.
+          </p>
+          <p>
+            <strong>BigQuery:</strong> Dataset <code>gold_data</code> com tabelas como
+            <code>gold_sales_metrics</code>, <code>gold_customer_segments</code>,
+            <code>gold_product_performance</code>, <code>gold_customer_lifetime_value</code>.
           </p>
         </div>
 
         <div class="flow-step accent">
-          <h3>Consumo e visualização</h3>
+          <h3>Orquestração & Agendamento</h3>
           <p>
-            O <strong>Power BI</strong> se conecta principalmente à camada Gold para criar dashboards,
-            relatórios operacionais e análises executivas.
+            <strong>Cloud Scheduler → Pub/Sub → Cloud Functions/Workflows</strong><br>
+            Triggers baseados em tempo (cron) e eventos, com retry e error handling automático.
+          </p>
+        </div>
+
+        <div class="flow-step accent">
+          <h3>Visualização & BI</h3>
+          <p>
+            <strong>Power BI</strong> conectado ao BigQuery Gold Layer para dashboards executivos,
+            relatórios operacionais e análises ad-hoc (Direct Query ou Import Mode).
           </p>
         </div>
       </div>
@@ -375,10 +402,11 @@
             </p>
           </div>
           <div class="timeline-item">
-            <h3>Terraform</h3>
+            <h3>Terraform (Infrastructure as Code)</h3>
             <p>
-              É a ferramenta que descreve toda a infraestrutura como código.
-              Em vez de criar tudo manualmente, o projeto define a estrutura em arquivos reutilizáveis.
+              <strong>OBRIGATÓRIO:</strong> Toda infraestrutura é gerenciada como código.
+              Módulos reutilizáveis para BigQuery, Dataproc, Cloud Functions, Pub/Sub, Scheduler, Workflows e Storage.
+              Ambientes separados: dev, staging e prod com variáveis específicas.
             </p>
           </div>
         </div>
@@ -439,41 +467,52 @@
         <h2>5. Estrutura de dados no BigQuery</h2>
         <p>O BigQuery é dividido em datasets conforme a maturidade dos dados:</p>
         <ul>
-          <li><code>bronze_data</code>: tabelas brutas, como <code>bronze_orders_raw</code>.</li>
-          <li><code>silver_data</code>: tabelas limpas, como <code>silver_orders</code>.</li>
-          <li><code>gold_data</code>: tabelas analíticas, como <code>gold_sales_metrics</code>.</li>
+          <li><code>bronze_data</code>: Dados brutos (bronze_customers_raw, bronze_products_raw, bronze_orders_raw, bronze_reviews_raw)
+            <ul>
+              <li><code>_metadata/</code>: ingestion_log, source_tracking</li>
+            </ul>
+          </li>
+          <li><code>silver_data</code>: Dados limpos (silver_customers, silver_products, silver_orders, silver_reviews)
+            <ul>
+              <li><code>_quality/</code>: validation_results, data_quality_metrics</li>
+            </ul>
+          </li>
+          <li><code>gold_data</code>: Dados de negócio (gold_sales_metrics, gold_customer_segments, gold_product_performance, gold_customer_lifetime_value, gold_cohort_analysis, gold_churn_prediction)
+            <ul>
+              <li><code>_views/</code>: vw_sales_dashboard, vw_customer_360, vw_product_insights</li>
+            </ul>
+          </li>
         </ul>
-        <p>
-          Também existem tabelas auxiliares para metadados, qualidade e views consumidas por BI.
-        </p>
       </div>
 
       <div class="card">
-        <h2>6. Estrutura no Cloud Storage</h2>
+        <h2>6. Estrutura no Cloud Storage (GCS)</h2>
         <ul>
-          <li><code>raw/</code>: arquivos originais recebidos.</li>
-          <li><code>staging/</code>: dados temporários de processamento.</li>
-          <li><code>processed/</code>: arquivos já transformados.</li>
-          <li><code>exports/</code>: saídas para consumo.</li>
-          <li><code>backups/</code>: cópias de segurança.</li>
+          <li><code>raw/</code>: Dados brutos por fonte (api/, bi-publisher/, bcc/) organizados por YYYY/MM/DD</li>
+          <li><code>staging/</code>: Dados temporários do Dataproc (temp/, checkpoints/)</li>
+          <li><code>processed/</code>: Dados processados (silver/, gold/) em formato Parquet</li>
+          <li><code>scripts/</code>: Scripts de processamento (pyspark/, dataform/)</li>
+          <li><code>configs/</code>: Configurações (schemas/, mappings/)</li>
+          <li><code>exports/</code>: Exports para Power BI em Parquet</li>
+          <li><code>backups/</code>: Backups do BigQuery organizados por data</li>
         </ul>
-        <p>
-          Para leigos: o Cloud Storage funciona como um sistema de pastas onde cada etapa do pipeline
-          guarda seus arquivos.
-        </p>
       </div>
 
       <div class="card">
-        <h2>7. Orquestração e automação</h2>
+        <h2>7. Orquestração e Automação</h2>
         <p>
-          O pipeline não depende de uma pessoa apertando botões manualmente.
-          Ele pode rodar sozinho com agenda e regras definidas.
+          Pipeline totalmente automatizado com agendamento e coordenação de processos.
         </p>
         <ul>
-          <li><strong>Cloud Scheduler:</strong> define horários.</li>
-          <li><strong>Pub/Sub:</strong> envia mensagens entre serviços.</li>
-          <li><strong>Workflows:</strong> coordena processos com dependências.</li>
+          <li><strong>Cloud Scheduler:</strong> Triggers baseados em tempo (cron jobs)</li>
+          <li><strong>Pub/Sub:</strong> Mensageria assíncrona entre serviços</li>
+          <li><strong>Workflows:</strong> Orquestração de pipelines complexos com dependências</li>
+          <li><strong>Retry & Error Handling:</strong> Recuperação automática de falhas</li>
         </ul>
+        <p>
+          <strong>Workflows disponíveis:</strong> daily-etl-pipeline.yaml, bronze-to-silver.yaml,
+          silver-to-gold.yaml, data-quality-check.yaml
+        </p>
       </div>
     </section>
 
@@ -486,47 +525,69 @@
       <div class="grid-3">
         <div class="simple-box">
           <h3><code>cloud-functions/</code></h3>
-          <p>Funções de ingestão, validação e enriquecimento.</p>
+          <p>ingest-api/, ingest-bi-publisher/, ingest-bcc/, transform-validation/</p>
         </div>
         <div class="simple-box">
           <h3><code>dataproc/</code></h3>
-          <p>Jobs PySpark para processamento pesado.</p>
+          <p>jobs/ (bronze_to_silver_*.py), libs/ (data_quality.py, transformations.py)</p>
         </div>
         <div class="simple-box">
           <h3><code>dataform/</code></h3>
-          <p>Transformações SQL para evolução das camadas.</p>
+          <p>definitions/ (bronze/, silver/, gold/), includes/ (macros)</p>
         </div>
         <div class="simple-box">
           <h3><code>workflows/</code></h3>
-          <p>Arquivos de orquestração dos pipelines.</p>
+          <p>daily-etl-pipeline.yaml, bronze-to-silver.yaml, silver-to-gold.yaml</p>
         </div>
         <div class="simple-box">
           <h3><code>terraform/</code></h3>
-          <p>Infraestrutura como código, com módulos reutilizáveis.</p>
+          <p>environments/ (dev, staging, prod), modules/ (bigquery, dataproc, cloud-function, etc.)</p>
         </div>
         <div class="simple-box">
-          <h3><code>tests/</code> e <code>monitoring/</code></h3>
-          <p>Testes, alertas e dashboards de operação.</p>
+          <h3><code>tests/</code></h3>
+          <p>unit/, integration/, e2e/</p>
+        </div>
+        <div class="simple-box">
+          <h3><code>monitoring/</code></h3>
+          <p>dashboards/, alerts/</p>
+        </div>
+        <div class="simple-box">
+          <h3><code>power-bi/</code></h3>
+          <p>templates/, datasets/, connections/</p>
+        </div>
+        <div class="simple-box">
+          <h3><code>config/</code> e <code>scripts/</code></h3>
+          <p>Configurações por ambiente e scripts utilitários</p>
         </div>
       </div>
     </section>
 
     <section class="section grid-2">
       <div class="card">
-        <h2>9. Por que Terraform é importante aqui?</h2>
+        <h2>9. Por que Terraform é OBRIGATÓRIO?</h2>
         <p>
-          O documento deixa claro que o foco do projeto é <strong>construir o código da infraestrutura</strong>,
-          e não criar recursos diretamente em produção.
+          <strong>IMPORTANTE:</strong> O foco do projeto é <strong>CONSTRUIR O CÓDIGO TERRAFORM</strong>,
+          não fazer deploy em produção. O deploy será feito posteriormente por equipe de DevOps/SRE através de CI/CD controlado.
         </p>
         <p>
-          Isso traz benefícios como:
+          <strong>O que o Agente DEVE fazer:</strong>
         </p>
         <ul>
-          <li>padronização do ambiente,</li>
-          <li>reuso de módulos,</li>
-          <li>versionamento no Git,</li>
-          <li>mais segurança para mudanças,</li>
-          <li>facilidade de revisão pela equipe.</li>
+          <li>✅ Escrever código Terraform modular e reutilizável</li>
+          <li>✅ Criar módulos para BigQuery, Dataproc, Cloud Functions, etc.</li>
+          <li>✅ Definir variáveis e outputs apropriados</li>
+          <li>✅ Validar com <code>terraform validate</code> e <code>terraform fmt</code></li>
+          <li>✅ Gerar <code>terraform plan</code> para visualizar mudanças</li>
+          <li>✅ Versionar código no Git</li>
+        </ul>
+        <p>
+          <strong>O que o Agente NÃO DEVE fazer:</strong>
+        </p>
+        <ul>
+          <li>❌ Executar <code>terraform apply</code> em produção</li>
+          <li>❌ Criar recursos reais no GCP</li>
+          <li>❌ Fazer deploy de infraestrutura</li>
+          <li>❌ Usar comandos gcloud para criar recursos</li>
         </ul>
       </div>
 
@@ -563,8 +624,8 @@
     </section>
 
     <footer>
-      Arquivo gerado com base em <code>pipeline-dados/.claude/BOB.md</code> —
-      Arquitetura do projeto explicada para público leigo.
+      Arquivo gerado com base em <code>.bob/BOB.md</code> —
+      Pipeline de Dados GCP - Arquitetura Medalhão explicada para público técnico e não técnico.
     </footer>
   </main>
 </body>
